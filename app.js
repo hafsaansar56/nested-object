@@ -1,4 +1,6 @@
-var allProduct = {
+var catalogData = {
+
+
     beautyProduct: {
         skinCare: {
             CeraVe: {
@@ -531,486 +533,1843 @@ var allProduct = {
             }
         }
     },
+
     homeAppliances: {
-        Philips: {
-            product1: {
-                name: "Philips Daily Collection Air Fryer",
-                description: "A compact air fryer using rapid air technology to fry, bake, and roast with little to no oil.",
-                src: "https://img.drz.lazcdn.com/static/pk/p/7ec8e86542333f20d28e12bbcbf8bcf9.jpg_720x720q80.jpg",
-                price: "26,500"
+        kitchenAppliances: {
+            Philips: {
+                product1: {
+                    name: "Philips Daily Collection Air Fryer",
+                    description: "A compact air fryer using rapid air technology to fry, bake, and roast with little to no oil.",
+                    src: "https://img.drz.lazcdn.com/static/pk/p/7ec8e86542333f20d28e12bbcbf8bcf9.jpg_720x720q80.jpg",
+                    price: "26,500"
+                },
+                product2: {
+                    name: "Philips Hand Mixer HR3705",
+                    description: "A 300W electric hand mixer with 5 speeds and turbo function for whipping and baking.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDVxCNai-7mvft1xNup-1OVR111f5NVi1OQPTPeG4AboHz6sl4_mNebKg&s=10",
+                    price: "9,800"
+                },
+                product3: {
+                    name: "Philips Electric Kettle HD9306",
+                    description: "A stainless steel cordless electric kettle with fast boiling and auto shut-off safety.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPx21wAYX9zqKA6n69iYs-V93xnsyk8wq2R1Ip0AChP0Hi9881t-dMRdk&s=10",
+                    price: "8,900"
+                },
+                product4: {
+                    name: "Philips Compact Countertop Toaster",
+                    description: "Everyday toaster with browning control and easy-clean crumb tray.",
+                    src: "https://img.drz.lazcdn.com/static/pk/p/7ec8e86542333f20d28e12bbcbf8bcf9.jpg_720x720q80.jpg",
+                    price: "7,600"
+                }
             },
-            product2: {
-                name: "Philips Dry Iron GC122",
-                description: "A lightweight non-stick soleplate iron designed for smooth and quick daily ironing.",
-                src: "https://lh6.googleusercontent.com/proxy/X5I_LU9dRXfm4IHA8Tg6_SF_uIlH_72qNKoL_-B1kLe2355zINQrKYy93occCDxWbQzL8hh-qk-uE6_9g1jHRjxSuadfvABasrM_v63bAlJxlA",
-                price: "6,200"
+            Bosch: {
+                product1: {
+                    name: "Bosch Hand Blender CleverMixx",
+                    description: "An ergonomic immersion hand blender ideal for soups, sauces, and baby food.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsQT2U-8I4YXf1JCYwjxrKroNoEKREDuj37Pfy4YGtXwPZYdGyMHPU9Qx0&s=10",
+                    price: "10,400"
+                },
+                product2: {
+                    name: "Bosch Compact Food Processor",
+                    description: "A multi-purpose kitchen processor for chopping, slicing, grating, and kneading.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQEQMGfwagIfSGVg6KETOIrdfOhO57pbp6LKJDpsP0MCAZ2-cWTCsS2Bo&s=10",
+                    price: "28,000"
+                },
+                product3: {
+                    name: "Bosch Drip Coffee Maker",
+                    description: "A sleek glass-carafe coffee maker with aroma preservation and drip-stop feature.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRCjeLYyOXHLO_RfDvqqV5atL7Fe1Z6cQLBAFjlqkY6RY8-zcMad4LRO0&s=10",
+                    price: "16,200"
+                },
+                product4: {
+                    name: "Bosch Kitchen Chopper Mini",
+                    description: "Compact chopper for herbs, nuts, and daily cooking prep.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQEQMGfwagIfSGVg6KETOIrdfOhO57pbp6LKJDpsP0MCAZ2-cWTCsS2Bo&s=10",
+                    price: "8,800"
+                }
             },
-            product3: {
-                name: "Philips Hand Mixer HR3705",
-                description: "A 300W electric hand mixer with 5 speeds and turbo function for whipping and baking.",
-                src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDVxCNai-7mvft1xNup-1OVR111f5NVi1OQPTPeG4AboHz6sl4_mNebKg&s=10",
-                price: "9,800"
+            Kenwood: {
+                product1: {
+                    name: "Kenwood Countertop Blender BLP15",
+                    description: "A multi-speed blender suitable for smoothies, shakes, and food prep.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTno8nonPhuynRi8sc32vT4hEXarfIVPZ6wE5yDQODy8t0Ay0W_SwcMjzU&s=10",
+                    price: "14,800"
+                },
+                product2: {
+                    name: "Kenwood Citrus Juicer JE290",
+                    description: "An electric citrus press with two-way rotation for maximum juice extraction.",
+                    src: "https://m.media-amazon.com/images/I/61Dcayz3RnL._AC_UF1000,1000_QL80_.jpg",
+                    price: "7,500"
+                },
+                product3: {
+                    name: "Kenwood Sandwich Maker SMP01",
+                    description: "A non-stick 2-slice sandwich toaster with indicator lights and cool-touch handle.",
+                    src: "https://friendshome.pk/cdn/shop/files/kenwood-sandwich-maker-model-smp01.jpg?v=1785318322&width=2048",
+                    price: "6,900"
+                },
+                product4: {
+                    name: "Kenwood Stand Mixer Prospero+",
+                    description: "A compact stand mixer with whisk, dough hook, and beater attachments for home baking.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRElL1agiQSs4-RwwVkT54_RtTq2fZZTw96nIvsNp-HFG-o7dH4w_JY-aI&s=10",
+                    price: "52,000"
+                }
             },
-            product4: {
-                name: "Philips Electric Kettle HD9306",
-                description: "A stainless steel cordless electric kettle with fast boiling and auto shut-off safety.",
-                src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPx21wAYX9zqKA6n69iYs-V93xnsyk8wq2R1Ip0AChP0Hi9881t-dMRdk&s=10",
-                price: "8,900"
+            Dyson: {
+                product1: {
+                    name: "Dyson Kitchen Air Multi-Blade Fan",
+                    description: "Bladeless airflow unit suited for warm kitchens and dining areas.",
+                    src: "https://dyson-h.assetsadobe2.com/is/image/content/dam/dyson/images/products/primary/310152-01.png?$responsive$&cropPathE=mobile&fit=stretch,1&wid=640",
+                    price: "98,000"
+                },
+                product2: {
+                    name: "Dyson Pure Kitchen Air Purifier",
+                    description: "Captures airborne particles and odors in open kitchen spaces.",
+                    src: "https://dyson-h.assetsadobe2.com/is/image/content/dam/dyson/products/air-treatment/purifiers/527e/overview/non-sco/N358_HomePage_Banner_PH03-US.jpg?$responsive$&cropPathE=mobile&fit=stretch,1&fmt=pjpeg&wid=640",
+                    price: "115,000"
+                },
+                product3: {
+                    name: "Dyson Compact Countertop Cleaner",
+                    description: "Lightweight cordless cleaning tool for kitchen counters and shelves.",
+                    src: "https://dyson-h.assetsadobe2.com/is/image/content/dam/dyson/leap-petite-global/markets/australia/floor-care/285M_PDP_Updated_800x1200_no_mini_motorised.jpg",
+                    price: "78,000"
+                },
+                product4: {
+                    name: "Dyson Handheld Crumb Vacuum",
+                    description: "Quick handheld vacuum for dining tables and kitchen corners.",
+                    src: "https://dyson-h.assetsadobe2.com/is/image/content/dam/dyson/leap-petite-global/dynamic-media/vacuums/sticks/248f/primary/Torque-nickel-blue-primary-SB.png",
+                    price: "69,000"
+                }
             }
         },
-        Dyson: {
-            product1: {
-                name: "Dyson V8 Cyclone Cordless Vacuum",
-                description: "A lightweight cordless stick vacuum with strong suction for floors, carpets, and upholstery.",
-                src: "https://dyson-h.assetsadobe2.com/is/image/content/dam/dyson/leap-petite-global/markets/australia/floor-care/285M_PDP_Updated_800x1200_no_mini_motorised.jpg",
-                price: "95,000"
+        cleaningAndVacuums: {
+            Dyson: {
+                product1: {
+                    name: "Dyson V8 Cyclone Cordless Vacuum",
+                    description: "A lightweight cordless stick vacuum with strong suction for floors, carpets, and upholstery.",
+                    src: "https://dyson-h.assetsadobe2.com/is/image/content/dam/dyson/leap-petite-global/markets/australia/floor-care/285M_PDP_Updated_800x1200_no_mini_motorised.jpg",
+                    price: "95,000"
+                },
+                product2: {
+                    name: "Dyson V11 Absolute Cordless Vacuum",
+                    description: "High-suction cordless vacuum cleaner with LCD screen and multiple cleaning attachments.",
+                    src: "https://dyson-h.assetsadobe2.com/is/image/content/dam/dyson/leap-petite-global/dynamic-media/vacuums/sticks/248f/primary/Torque-nickel-blue-primary-SB.png",
+                    price: "145,000"
+                },
+                product3: {
+                    name: "Dyson Fluffy Floor Stick Vacuum",
+                    description: "Cordless cleaner designed for hard floors and daily dust pickup.",
+                    src: "https://dyson-h.assetsadobe2.com/is/image/content/dam/dyson/leap-petite-global/markets/australia/floor-care/285M_PDP_Updated_800x1200_no_mini_motorised.jpg",
+                    price: "105,000"
+                },
+                product4: {
+                    name: "Dyson Pet & Upholstery Vacuum",
+                    description: "Strong suction stick vacuum for stairs, rugs, and fabric surfaces.",
+                    src: "https://dyson-h.assetsadobe2.com/is/image/content/dam/dyson/leap-petite-global/dynamic-media/vacuums/sticks/248f/primary/Torque-nickel-blue-primary-SB.png",
+                    price: "125,000"
+                }
             },
-            product2: {
-                name: "Dyson Pure Cool Purifying Fan",
-                description: "A HEPA air purifier and tower fan that captures allergens and circulates clean air.",
-                src: "https://dyson-h.assetsadobe2.com/is/image/content/dam/dyson/images/products/primary/310152-01.png?$responsive$&cropPathE=mobile&fit=stretch,1&wid=640",
-                price: "118,000"
+            Philips: {
+                product1: {
+                    name: "Philips Bagless Drum Vacuum",
+                    description: "Cyclonic dust container vacuum for whole-home floor cleaning.",
+                    src: "https://img.drz.lazcdn.com/static/pk/p/7ec8e86542333f20d28e12bbcbf8bcf9.jpg_720x720q80.jpg",
+                    price: "34,500"
+                },
+                product2: {
+                    name: "Philips Cordless Stick Cleaner",
+                    description: "Easy-to-maneuver stick vacuum for quick daily sweeps.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDVxCNai-7mvft1xNup-1OVR111f5NVi1OQPTPeG4AboHz6sl4_mNebKg&s=10",
+                    price: "42,000"
+                },
+                product3: {
+                    name: "Philips Handheld Spot Vacuum",
+                    description: "Compact vacuum for cars, sofas, and tight spaces.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPx21wAYX9zqKA6n69iYs-V93xnsyk8wq2R1Ip0AChP0Hi9881t-dMRdk&s=10",
+                    price: "14,200"
+                },
+                product4: {
+                    name: "Philips Multi-Surface Floor Cleaner",
+                    description: "Lightweight vacuum with crevice and brush nozzles.",
+                    src: "https://lh6.googleusercontent.com/proxy/X5I_LU9dRXfm4IHA8Tg6_SF_uIlH_72qNKoL_-B1kLe2355zINQrKYy93occCDxWbQzL8hh-qk-uE6_9g1jHRjxSuadfvABasrM_v63bAlJxlA",
+                    price: "28,900"
+                }
             },
-            product3: {
-                name: "Dyson V11 Absolute Cordless Vacuum",
-                description: "High-suction cordless vacuum cleaner with LCD screen and multiple cleaning attachments.",
-                src: "https://dyson-h.assetsadobe2.com/is/image/content/dam/dyson/leap-petite-global/dynamic-media/vacuums/sticks/248f/primary/Torque-nickel-blue-primary-SB.png",
-                price: "145,000"
+            Bosch: {
+                product1: {
+                    name: "Bosch Unlimited Cordless Vacuum",
+                    description: "Flexible cordless vacuum for floors and above-floor reach.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlKrEy2DVRmOljzWsOpY2xj8h47zS-z8qCrgNZTv-m0kp4EPCFwx95-HCp&s=10",
+                    price: "56,000"
+                },
+                product2: {
+                    name: "Bosch Canister Floor Vacuum",
+                    description: "Steady suction canister cleaner for carpets and tiles.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsQT2U-8I4YXf1JCYwjxrKroNoEKREDuj37Pfy4YGtXwPZYdGyMHPU9Qx0&s=10",
+                    price: "38,500"
+                },
+                product3: {
+                    name: "Bosch Compact Handheld Vac",
+                    description: "Cordless handheld cleaner for quick messes.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQEQMGfwagIfSGVg6KETOIrdfOhO57pbp6LKJDpsP0MCAZ2-cWTCsS2Bo&s=10",
+                    price: "15,800"
+                },
+                product4: {
+                    name: "Bosch HEPA Home Cleaner",
+                    description: "Filtered vacuum cleaner suited for dust-sensitive homes.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRCjeLYyOXHLO_RfDvqqV5atL7Fe1Z6cQLBAFjlqkY6RY8-zcMad4LRO0&s=10",
+                    price: "46,000"
+                }
             },
-            product4: {
-                name: "Dyson Humidosify+Cool Air Purifier",
-                description: "All-in-one air purifier, humidifier, and cooling fan for indoor comfort.",
-                src: "https://dyson-h.assetsadobe2.com/is/image/content/dam/dyson/products/air-treatment/purifiers/527e/overview/non-sco/N358_HomePage_Banner_PH03-US.jpg?$responsive$&cropPathE=mobile&fit=stretch,1&fmt=pjpeg&wid=640",
-                price: "160,000"
+            Kenwood: {
+                product1: {
+                    name: "Kenwood Upright Home Vacuum",
+                    description: "Practical vacuum cleaner for everyday floor maintenance.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTno8nonPhuynRi8sc32vT4hEXarfIVPZ6wE5yDQODy8t0Ay0W_SwcMjzU&s=10",
+                    price: "24,500"
+                },
+                product2: {
+                    name: "Kenwood Cyclone Stick Vacuum",
+                    description: "Lightweight stick cleaner with easy-empty bin.",
+                    src: "https://m.media-amazon.com/images/I/61Dcayz3RnL._AC_UF1000,1000_QL80_.jpg",
+                    price: "29,800"
+                },
+                product3: {
+                    name: "Kenwood Wet & Dry Utility Vac",
+                    description: "Versatile cleaner for indoor and garage spills.",
+                    src: "https://friendshome.pk/cdn/shop/files/kenwood-sandwich-maker-model-smp01.jpg?v=1785318322&width=2048",
+                    price: "32,000"
+                },
+                product4: {
+                    name: "Kenwood Portable Hand Vacuum",
+                    description: "Compact cleaner for cushions and car seats.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRElL1agiQSs4-RwwVkT54_RtTq2fZZTw96nIvsNp-HFG-o7dH4w_JY-aI&s=10",
+                    price: "11,400"
+                }
             }
         },
-        Bosch: {
-            product1: {
-                name: "Bosch Steam Iron TDA1024010",
-                description: "A reliable steam iron with a smooth soleplate for everyday clothes ironing.",
-                src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlKrEy2DVRmOljzWsOpY2xj8h47zS-z8qCrgNZTv-m0kp4EPCFwx95-HCp&s=10",
-                price: "11,500"
+        ironingAndGarmentCare: {
+            Philips: {
+                product1: {
+                    name: "Philips Dry Iron GC122",
+                    description: "A lightweight non-stick soleplate iron designed for smooth and quick daily ironing.",
+                    src: "https://lh6.googleusercontent.com/proxy/X5I_LU9dRXfm4IHA8Tg6_SF_uIlH_72qNKoL_-B1kLe2355zINQrKYy93occCDxWbQzL8hh-qk-uE6_9g1jHRjxSuadfvABasrM_v63bAlJxlA",
+                    price: "6,200"
+                },
+                product2: {
+                    name: "Philips Steam Iron Daily Care",
+                    description: "Smooth soleplate steam iron for crisp everyday shirts and suits.",
+                    src: "https://img.drz.lazcdn.com/static/pk/p/7ec8e86542333f20d28e12bbcbf8bcf9.jpg_720x720q80.jpg",
+                    price: "9,400"
+                },
+                product3: {
+                    name: "Philips Handheld Garment Steamer",
+                    description: "Fast-heat steamer for refreshing hanging clothes and kurtas.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDVxCNai-7mvft1xNup-1OVR111f5NVi1OQPTPeG4AboHz6sl4_mNebKg&s=10",
+                    price: "13,500"
+                },
+                product4: {
+                    name: "Philips Precision Tip Iron",
+                    description: "Pointed soleplate iron for collars, cuffs, and embroidery.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPx21wAYX9zqKA6n69iYs-V93xnsyk8wq2R1Ip0AChP0Hi9881t-dMRdk&s=10",
+                    price: "8,100"
+                }
             },
-            product2: {
-                name: "Bosch Hand Blender CleverMixx",
-                description: "An ergonomic immersion hand blender ideal for soups, sauces, and baby food.",
-                src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsQT2U-8I4YXf1JCYwjxrKroNoEKREDuj37Pfy4YGtXwPZYdGyMHPU9Qx0&s=10",
-                price: "10,400"
+            Bosch: {
+                product1: {
+                    name: "Bosch Steam Iron TDA1024010",
+                    description: "A reliable steam iron with a smooth soleplate for everyday clothes ironing.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlKrEy2DVRmOljzWsOpY2xj8h47zS-z8qCrgNZTv-m0kp4EPCFwx95-HCp&s=10",
+                    price: "11,500"
+                },
+                product2: {
+                    name: "Bosch Sensixx Steam Iron",
+                    description: "Steady steam output iron for cotton, lawn, and linen fabrics.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsQT2U-8I4YXf1JCYwjxrKroNoEKREDuj37Pfy4YGtXwPZYdGyMHPU9Qx0&s=10",
+                    price: "14,800"
+                },
+                product3: {
+                    name: "Bosch Compact Dry Iron",
+                    description: "Simple temperature-dial iron for quick daily touch-ups.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQEQMGfwagIfSGVg6KETOIrdfOhO57pbp6LKJDpsP0MCAZ2-cWTCsS2Bo&s=10",
+                    price: "7,200"
+                },
+                product4: {
+                    name: "Bosch Vertical Fabric Steamer",
+                    description: "Convenient steamer for delicate fabrics and formal wear.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRCjeLYyOXHLO_RfDvqqV5atL7Fe1Z6cQLBAFjlqkY6RY8-zcMad4LRO0&s=10",
+                    price: "16,900"
+                }
             },
-            product3: {
-                name: "Bosch Compact Food Processor",
-                description: "A multi-purpose kitchen processor for chopping, slicing, grating, and kneading.",
-                src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQEQMGfwagIfSGVg6KETOIrdfOhO57pbp6LKJDpsP0MCAZ2-cWTCsS2Bo&s=10",
-                price: "28,000"
+            Kenwood: {
+                product1: {
+                    name: "Kenwood Non-Stick Dry Iron",
+                    description: "Everyday dry iron with smooth gliding base for regular use.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTno8nonPhuynRi8sc32vT4hEXarfIVPZ6wE5yDQODy8t0Ay0W_SwcMjzU&s=10",
+                    price: "5,400"
+                },
+                product2: {
+                    name: "Kenwood Spray & Steam Iron",
+                    description: "Adjustable steam iron with water spray mist for stubborn creases.",
+                    src: "https://m.media-amazon.com/images/I/61Dcayz3RnL._AC_UF1000,1000_QL80_.jpg",
+                    price: "8,300"
+                },
+                product3: {
+                    name: "Kenwood Garment Care Steamer",
+                    description: "Portable steamer for quick wrinkle removal before outings.",
+                    src: "https://friendshome.pk/cdn/shop/files/kenwood-sandwich-maker-model-smp01.jpg?v=1785318322&width=2048",
+                    price: "11,200"
+                },
+                product4: {
+                    name: "Kenwood Heavyweight Pressing Iron",
+                    description: "Sturdy soleplate iron suited for thicker winter fabrics.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRElL1agiQSs4-RwwVkT54_RtTq2fZZTw96nIvsNp-HFG-o7dH4w_JY-aI&s=10",
+                    price: "6,750"
+                }
             },
-            product4: {
-                name: "Bosch Drip Coffee Maker",
-                description: "A sleek glass-carafe coffee maker with aroma preservation and drip-stop feature.",
-                src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRCjeLYyOXHLO_RfDvqqV5atL7Fe1Z6cQLBAFjlqkY6RY8-zcMad4LRO0&s=10",
-                price: "16,200"
+            Dyson: {
+                product1: {
+                    name: "Dyson Air-Care Fabric Dryer",
+                    description: "Gentle airflow dryer attachment for delicate garments.",
+                    src: "https://dyson-h.assetsadobe2.com/is/image/content/dam/dyson/images/products/primary/310152-01.png?$responsive$&cropPathE=mobile&fit=stretch,1&wid=640",
+                    price: "68,000"
+                },
+                product2: {
+                    name: "Dyson Closet Air Purifier",
+                    description: "Keeps wardrobe air fresh and dust-free.",
+                    src: "https://dyson-h.assetsadobe2.com/is/image/content/dam/dyson/products/air-treatment/purifiers/527e/overview/non-sco/N358_HomePage_Banner_PH03-US.jpg?$responsive$&cropPathE=mobile&fit=stretch,1&fmt=pjpeg&wid=640",
+                    price: "89,000"
+                },
+                product3: {
+                    name: "Dyson Lint & Dust Mini Cleaner",
+                    description: "Compact cleaner for drapes, upholstery, and fabrics.",
+                    src: "https://dyson-h.assetsadobe2.com/is/image/content/dam/dyson/leap-petite-global/markets/australia/floor-care/285M_PDP_Updated_800x1200_no_mini_motorised.jpg",
+                    price: "74,000"
+                },
+                product4: {
+                    name: "Dyson Precision Fabric Care Unit",
+                    description: "Controlled airflow device for gentle garment refreshing.",
+                    src: "https://dyson-h.assetsadobe2.com/is/image/content/dam/dyson/leap-petite-global/dynamic-media/vacuums/sticks/248f/primary/Torque-nickel-blue-primary-SB.png",
+                    price: "82,000"
+                }
             }
         },
-        Kenwood: {
-            product1: {
-                name: "Kenwood Countertop Blender BLP15",
-                description: "A multi-speed blender suitable for smoothies, shakes, and food prep.",
-                src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTno8nonPhuynRi8sc32vT4hEXarfIVPZ6wE5yDQODy8t0Ay0W_SwcMjzU&s=10",
-                price: "14,800"
+        airPurifiersAndFans: {
+            Dyson: {
+                product1: {
+                    name: "Dyson Pure Cool Purifying Fan",
+                    description: "A HEPA air purifier and tower fan that captures allergens and circulates clean air.",
+                    src: "https://dyson-h.assetsadobe2.com/is/image/content/dam/dyson/images/products/primary/310152-01.png?$responsive$&cropPathE=mobile&fit=stretch,1&wid=640",
+                    price: "118,000"
+                },
+                product2: {
+                    name: "Dyson Humidosify+Cool Air Purifier",
+                    description: "All-in-one air purifier, humidifier, and cooling fan for indoor comfort.",
+                    src: "https://dyson-h.assetsadobe2.com/is/image/content/dam/dyson/products/air-treatment/purifiers/527e/overview/non-sco/N358_HomePage_Banner_PH03-US.jpg?$responsive$&cropPathE=mobile&fit=stretch,1&fmt=pjpeg&wid=640",
+                    price: "160,000"
+                },
+                product3: {
+                    name: "Dyson Pure Hot+Cool Tower",
+                    description: "Purifies air while providing room cooling and controlled heating.",
+                    src: "https://dyson-h.assetsadobe2.com/is/image/content/dam/dyson/images/products/primary/310152-01.png?$responsive$&cropPathE=mobile&fit=stretch,1&wid=640",
+                    price: "138,000"
+                },
+                product4: {
+                    name: "Dyson Big+Quiet Formaldehyde Purifier",
+                    description: "High-capacity air purifier built for large living rooms and open spaces.",
+                    src: "https://dyson-h.assetsadobe2.com/is/image/content/dam/dyson/products/air-treatment/purifiers/527e/overview/non-sco/N358_HomePage_Banner_PH03-US.jpg?$responsive$&cropPathE=mobile&fit=stretch,1&fmt=pjpeg&wid=640",
+                    price: "185,000"
+                }
             },
-            product2: {
-                name: "Kenwood Citrus Juicer JE290",
-                description: "An electric citrus press with two-way rotation for maximum juice extraction.",
-                src: "https://m.media-amazon.com/images/I/61Dcayz3RnL._AC_UF1000,1000_QL80_.jpg",
-                price: "7,500"
+            Philips: {
+                product1: {
+                    name: "Philips 800 Series Air Purifier",
+                    description: "Compact HEPA air purifier that removes fine allergens and pollen.",
+                    src: "https://img.drz.lazcdn.com/static/pk/p/7ec8e86542333f20d28e12bbcbf8bcf9.jpg_720x720q80.jpg",
+                    price: "39,000"
+                },
+                product2: {
+                    name: "Philips 2000i Smart Air Purifier",
+                    description: "Monitors indoor air quality in real time for bedrooms and lounges.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDVxCNai-7mvft1xNup-1OVR111f5NVi1OQPTPeG4AboHz6sl4_mNebKg&s=10",
+                    price: "64,000"
+                },
+                product3: {
+                    name: "Philips Pedestal Air Circulator",
+                    description: "Quiet multi-speed room fan for steady air circulation.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPx21wAYX9zqKA6n69iYs-V93xnsyk8wq2R1Ip0AChP0Hi9881t-dMRdk&s=10",
+                    price: "21,000"
+                },
+                product4: {
+                    name: "Philips Desk Cooling Fan",
+                    description: "Compact personal fan for study tables and home offices.",
+                    src: "https://lh6.googleusercontent.com/proxy/X5I_LU9dRXfm4IHA8Tg6_SF_uIlH_72qNKoL_-B1kLe2355zINQrKYy93occCDxWbQzL8hh-qk-uE6_9g1jHRjxSuadfvABasrM_v63bAlJxlA",
+                    price: "11,800"
+                }
             },
-            product3: {
-                name: "Kenwood Sandwich Maker SMP01",
-                description: "A non-stick 2-slice sandwich toaster with indicator lights and cool-touch handle.",
-                src: "https://friendshome.pk/cdn/shop/files/kenwood-sandwich-maker-model-smp01.jpg?v=1785318322&width=2048",
-                price: "6,900"
+            Bosch: {
+                product1: {
+                    name: "Bosch Air 2000 Room Purifier",
+                    description: "Filters dust and airborne particles for cleaner home air.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRCjeLYyOXHLO_RfDvqqV5atL7Fe1Z6cQLBAFjlqkY6RY8-zcMad4LRO0&s=10",
+                    price: "44,000"
+                },
+                product2: {
+                    name: "Bosch Quiet Air Tower Fan",
+                    description: "Smooth oscillation tower fan with sleep timer mode.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlKrEy2DVRmOljzWsOpY2xj8h47zS-z8qCrgNZTv-m0kp4EPCFwx95-HCp&s=10",
+                    price: "23,500"
+                },
+                product3: {
+                    name: "Bosch FreshAir Dehumidifier",
+                    description: "Helps control excess indoor moisture in humid rooms.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQEQMGfwagIfSGVg6KETOIrdfOhO57pbp6LKJDpsP0MCAZ2-cWTCsS2Bo&s=10",
+                    price: "54,000"
+                },
+                product4: {
+                    name: "Bosch Compact Table Fan",
+                    description: "Sturdy table fan with tilt head and 3 speed settings.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsQT2U-8I4YXf1JCYwjxrKroNoEKREDuj37Pfy4YGtXwPZYdGyMHPU9Qx0&s=10",
+                    price: "13,500"
+                }
             },
-            product4: {
-                name: "Kenwood Stand Mixer Prospero+",
-                description: "A compact stand mixer with whisk, dough hook, and beater attachments for home baking.",
-                src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRElL1agiQSs4-RwwVkT54_RtTq2fZZTw96nIvsNp-HFG-o7dH4w_JY-aI&s=10",
-                price: "52,000"
+            Kenwood: {
+                product1: {
+                    name: "Kenwood Room Air Cooler",
+                    description: "Evaporative air cooler with water tank for warm weather relief.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTno8nonPhuynRi8sc32vT4hEXarfIVPZ6wE5yDQODy8t0Ay0W_SwcMjzU&s=10",
+                    price: "29,800"
+                },
+                product2: {
+                    name: "Kenwood HEPA Air Purifier",
+                    description: "Helps trap household dust and odors in living spaces.",
+                    src: "https://m.media-amazon.com/images/I/61Dcayz3RnL._AC_UF1000,1000_QL80_.jpg",
+                    price: "35,000"
+                },
+                product3: {
+                    name: "Kenwood High-Velocity Pedestal Fan",
+                    description: "Strong airflow stand fan with metal grill for warm rooms.",
+                    src: "https://friendshome.pk/cdn/shop/files/kenwood-sandwich-maker-model-smp01.jpg?v=1785318322&width=2048",
+                    price: "17,900"
+                },
+                product4: {
+                    name: "Kenwood Mist & Cool Fan",
+                    description: "Combines cooling breeze with fine mist function.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRElL1agiQSs4-RwwVkT54_RtTq2fZZTw96nIvsNp-HFG-o7dH4w_JY-aI&s=10",
+                    price: "26,400"
+                }
             }
         }
     },
     clothings: {
-        Khaadi: {
-            product1: {
-                name: "Khaadi Embroidered Lawn Suit",
-                description: "A breathable cotton lawn outfit featuring subtle embroidery suitable for daytime wear.",
-                src: "https://us.khaadi.com/dw/image/v2/BJTG_PRD/on/demandware.static/-/Sites-khaadi-master-catalog/default/dwe0caa036/images/hi-res/t-a22-26-118fb2_multi_5.jpg?sw=800&sh=1200",
-                price: "7,490"
+        unstitchedSuits: {
+            Khaadi: {
+                product1: {
+                    name: "Khaadi Embroidered Lawn Suit",
+                    description: "A breathable cotton lawn outfit featuring subtle embroidery suitable for daytime wear.",
+                    src: "https://us.khaadi.com/dw/image/v2/BJTG_PRD/on/demandware.static/-/Sites-khaadi-master-catalog/default/dwe0caa036/images/hi-res/t-a22-26-118fb2_multi_5.jpg?sw=800&sh=1200",
+                    price: "7,490"
+                },
+                product2: {
+                    name: "Khaadi 3-Piece Floral Lawn Suit",
+                    description: "Unstitched lawn shirt, trousers, and printed dupatta for warm days.",
+                    src: "https://pk.khaadi.com/dw/image/v2/BJTG_PRD/on/demandware.static/-/Sites-khaadi-master-catalog/default/dwfd833c67/images/hi-res/25-09-12e2-05ta_multi_1.jpg?sw=800&sh=1200",
+                    price: "6,890"
+                },
+                product3: {
+                    name: "Khaadi Jacquard Dupatta",
+                    description: "A lightweight textured jacquard dupatta to pair with formal or semi-formal outfits.",
+                    src: "https://pk.khaadi.com/dw/image/v2/BJTG_PRD/on/demandware.static/-/Sites-khaadi-master-catalog/default/dwe69bcbbb/images/hi-res/drsn01c_multi_2.jpg?sw=800&sh=1200",
+                    price: "2,490"
+                },
+                product4: {
+                    name: "Khaadi Cotton Silk Festive Suit",
+                    description: "Textured unstitched suit with woven border detailing.",
+                    src: "https://us.khaadi.com/dw/image/v2/BJTG_PRD/on/demandware.static/-/Sites-khaadi-master-catalog/default/dwe0caa036/images/hi-res/t-a22-26-118fb2_multi_5.jpg?sw=800&sh=1200",
+                    price: "8,290"
+                }
             },
-            product2: {
-                name: "Khaadi Printed Cotton Kurta",
-                description: "A vibrant everyday printed kurta crafted from soft woven cotton fabric.",
-                src: "https://pk.khaadi.com/dw/image/v2/BJTG_PRD/on/demandware.static/-/Sites-khaadi-master-catalog/default/dwfd833c67/images/hi-res/25-09-12e2-05ta_multi_1.jpg?sw=800&sh=1200",
-                price: "3,690"
+            Sapphire: {
+                product1: {
+                    name: "Sapphire 3-Piece Unstitched Lawn Set",
+                    description: "Printed lawn shirt with matching trousers and chiffon dupatta.",
+                    src: "https://pk.sapphireonline.pk/dw/image/v2/BKSB_PRD/on/demandware.static/-/Sites-sapphire-master-catalog/default/dw021c0d2a/images/Aug26/11thAug26Final/U3PEADD26V11_2.JPG?sw=1000&sh=1200",
+                    price: "5,490"
+                },
+                product2: {
+                    name: "Sapphire Embroidered Lawn 3-Piece",
+                    description: "Soft lawn suit with embroidered neckline patch and printed dupatta.",
+                    src: "https://sapphire-online.com/dw/image/v2/BKSB_PRD/on/demandware.static/-/Sites-sapphire-master-catalog/default/dwda784657/images/oct26/10OctRTW/3PCFC6CA017S_999_2.JPG?sw=1000&sh=1200",
+                    price: "6,390"
+                },
+                product3: {
+                    name: "Sapphire Cambric Unstitched Suit",
+                    description: "Smooth cambric fabric suit designed for tailored everyday wear.",
+                    src: "https://pk.sapphireonline.pk/dw/image/v2/BKSB_PRD/on/demandware.static/-/Sites-sapphire-master-catalog/default/dwf83e669e/images/July26/8thJuly26/WTOP26V60005_999_2.JPG?sw=1000&sh=1200",
+                    price: "4,990"
+                },
+                product4: {
+                    name: "Sapphire Linen Unstitched Set",
+                    description: "Breathable linen shirt and dupatta set for transitional weather.",
+                    src: "https://pk.sapphireonline.pk/dw/image/v2/BKSB_PRD/on/demandware.static/-/Sites-sapphire-master-catalog/default/dwb373cc98/images/May26/7thMay26/WBTM26V50011_999_2.JPG?sw=1000&sh=1200",
+                    price: "5,790"
+                }
             },
-            product3: {
-                name: "Khaadi Jacquard Dupatta",
-                description: "A lightweight textured jacquard dupatta to pair with formal or semi-formal outfits.",
-                src: "https://pk.khaadi.com/dw/image/v2/BJTG_PRD/on/demandware.static/-/Sites-khaadi-master-catalog/default/dwe69bcbbb/images/hi-res/drsn01c_multi_2.jpg?sw=800&sh=1200",
-                price: "2,490"
+            "Gul Ahmed": {
+                product1: {
+                    name: "Gul Ahmed Chunri Lawn 3-Piece Suit",
+                    description: "Traditional chunri-inspired lawn suit with vibrant colors and matching dupatta.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTORs-he6kbdDeuBTyfwUmacfEJRgAaNBFQeeMX9jgXJmI0pT0NEikQKs&s=10",
+                    price: "6,200"
+                },
+                product2: {
+                    name: "Gul Ahmed Embroidered Khaddar Shawl Suit",
+                    description: "Warm winter khaddar outfit paired with a woven shawl.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1DN6greho1OMNu36F4Zy3aPNiXG_r2XIfD7JxIhldOA&s",
+                    price: "6,950"
+                },
+                product3: {
+                    name: "Gul Ahmed Digital Print Lawn Suit",
+                    description: "Crisp lawn 3-piece unstitched set with botanical print.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8hgRPkKc_Nzv8G5_CzBYryoUcr8Z_YyMHzcABqMrR78Lk3f5RakJl2sKX&s=10",
+                    price: "5,650"
+                },
+                product4: {
+                    name: "Gul Ahmed Boski Men Unstitched Fabric",
+                    description: "Classic lustrous fabric cut for custom stitched shalwar kameez.",
+                    src: "https://rangreza.net/cdn/shop/files/Men-Suits-Color-Green-Blended-Regular-Fit-SK-STY25-095-Front.webp?v=1777779661&width=1080",
+                    price: "4,850"
+                }
             },
-            product4: {
-                name: "Khaadi Straight Cambric Trousers",
-                description: "Classic straight-cut cambric trousers designed for all-day comfort.",
-                src: "https://int.stylo.pk/cdn/shop/files/PL607909_600x.webp?v=1788851090",
-                price: "2,190"
+            Outfitters: {
+                product1: {
+                    name: "Outfitters Cotton Fabric Bundle",
+                    description: "Soft woven cotton yardage for custom casual shirts.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiAiKseytjyMsqBKqPdrhwbFidd4sYCMZXFJBz34UzIA&s",
+                    price: "2,990"
+                },
+                product2: {
+                    name: "Outfitters Twill Fabric Yardage",
+                    description: "Structured cotton twill fabric suitable for overshirts or trousers.",
+                    src: "https://images.urbndata.com/is/image/UrbanOutfitters/68846294_031_d?$xlarge$&fit=constrain&qlt=80&wid=640",
+                    price: "3,290"
+                },
+                product3: {
+                    name: "Outfitters Denim Fabric Cut",
+                    description: "Durable blue denim cloth for custom tailoring projects.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwzp3_OGQk3vTgFUCMOUEUkUDBagnjtqxV8BLLyJBkHA&s",
+                    price: "3,590"
+                },
+                product4: {
+                    name: "Outfitters Fleece Fabric Meter",
+                    description: "Soft brushed fleece fabric for cool-weather wear.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFD2Kp7oggOPhRYMbeb2qHWyOV9Ehune18wpjMtVf21A&s",
+                    price: "2,790"
+                }
             }
         },
-        Sapphire: {
-            product1: {
-                name: "Sapphire Relaxed Fit Cotton Shirt",
-                description: "A classic button-down cotton shirt with a relaxed silhouette for everyday comfort.",
-                src: "https://pk.sapphireonline.pk/dw/image/v2/BKSB_PRD/on/demandware.static/-/Sites-sapphire-master-catalog/default/dwf83e669e/images/July26/8thJuly26/WTOP26V60005_999_2.JPG?sw=1000&sh=1200",
-                price: "3,990"
+        kurtasAndTunics: {
+            Khaadi: {
+                product1: {
+                    name: "Khaadi Printed Cotton Kurta",
+                    description: "A vibrant everyday printed kurta crafted from soft woven cotton fabric.",
+                    src: "https://pk.khaadi.com/dw/image/v2/BJTG_PRD/on/demandware.static/-/Sites-khaadi-master-catalog/default/dwfd833c67/images/hi-res/25-09-12e2-05ta_multi_1.jpg?sw=800&sh=1200",
+                    price: "3,690"
+                },
+                product2: {
+                    name: "Khaadi Straight Kurta With Tassels",
+                    description: "Relaxed straight-cut kurta with subtle neckline detailing.",
+                    src: "https://us.khaadi.com/dw/image/v2/BJTG_PRD/on/demandware.static/-/Sites-khaadi-master-catalog/default/dwe0caa036/images/hi-res/t-a22-26-118fb2_multi_5.jpg?sw=800&sh=1200",
+                    price: "4,290"
+                },
+                product3: {
+                    name: "Khaadi Lawn A-Line Kurta",
+                    description: "Breezy A-line silhouette kurta for comfortable daytime wear.",
+                    src: "https://pk.khaadi.com/dw/image/v2/BJTG_PRD/on/demandware.static/-/Sites-khaadi-master-catalog/default/dwe69bcbbb/images/hi-res/drsn01c_multi_2.jpg?sw=800&sh=1200",
+                    price: "3,890"
+                },
+                product4: {
+                    name: "Khaadi Embroidered Festive Kurta",
+                    description: "Smart stitched kurta with threadwork accents for gatherings.",
+                    src: "https://us.khaadi.com/dw/image/v2/BJTG_PRD/on/demandware.static/-/Sites-khaadi-master-catalog/default/dwe0caa036/images/hi-res/t-a22-26-118fb2_multi_5.jpg?sw=800&sh=1200",
+                    price: "4,990"
+                }
             },
-            product2: {
-                name: "Sapphire 3-Piece Unstitched Lawn Set",
-                description: "Printed lawn shirt with matching trousers and chiffon dupatta.",
-                src: "https://pk.sapphireonline.pk/dw/image/v2/BKSB_PRD/on/demandware.static/-/Sites-sapphire-master-catalog/default/dw021c0d2a/images/Aug26/11thAug26Final/U3PEADD26V11_2.JPG?sw=1000&sh=1200",
-                price: "5,490"
+            Sapphire: {
+                product1: {
+                    name: "Sapphire Embroidered Viscose Tunic",
+                    description: "A soft viscose tunic featuring delicate neckline embroidery for casual gatherings.",
+                    src: "https://sapphire-online.com/dw/image/v2/BKSB_PRD/on/demandware.static/-/Sites-sapphire-master-catalog/default/dwda784657/images/oct26/10OctRTW/3PCFC6CA017S_999_2.JPG?sw=1000&sh=1200",
+                    price: "4,790"
+                },
+                product2: {
+                    name: "Sapphire Relaxed Fit Cotton Shirt",
+                    description: "A classic button-down cotton shirt with a relaxed silhouette for everyday comfort.",
+                    src: "https://pk.sapphireonline.pk/dw/image/v2/BKSB_PRD/on/demandware.static/-/Sites-sapphire-master-catalog/default/dwf83e669e/images/July26/8thJuly26/WTOP26V60005_999_2.JPG?sw=1000&sh=1200",
+                    price: "3,990"
+                },
+                product3: {
+                    name: "Sapphire Printed Lawn Tunic",
+                    description: "Lightweight printed tunic easy to pair with trousers.",
+                    src: "https://pk.sapphireonline.pk/dw/image/v2/BKSB_PRD/on/demandware.static/-/Sites-sapphire-master-catalog/default/dw021c0d2a/images/Aug26/11thAug26Final/U3PEADD26V11_2.JPG?sw=1000&sh=1200",
+                    price: "3,490"
+                },
+                product4: {
+                    name: "Sapphire Poplin Long Kurta",
+                    description: "Clean-cut poplin kurta suitable for work and daily errands.",
+                    src: "https://pk.sapphireonline.pk/dw/image/v2/BKSB_PRD/on/demandware.static/-/Sites-sapphire-master-catalog/default/dwb373cc98/images/May26/7thMay26/WBTM26V50011_999_2.JPG?sw=1000&sh=1200",
+                    price: "3,790"
+                }
             },
-            product3: {
-                name: "Sapphire Embroidered Viscose Tunic",
-                description: "A soft viscose tunic featuring delicate neckline embroidery for casual gatherings.",
-                src: "https://sapphire-online.com/dw/image/v2/BKSB_PRD/on/demandware.static/-/Sites-sapphire-master-catalog/default/dwda784657/images/oct26/10OctRTW/3PCFC6CA017S_999_2.JPG?sw=1000&sh=1200",
-                price: "4,790"
+            "Gul Ahmed": {
+                product1: {
+                    name: "Gul Ahmed Printed Cambric Kurta",
+                    description: "A lightweight printed kurta made for comfortable casual wear.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8hgRPkKc_Nzv8G5_CzBYryoUcr8Z_YyMHzcABqMrR78Lk3f5RakJl2sKX&s=10",
+                    price: "3,450"
+                },
+                product2: {
+                    name: "Gul Ahmed Men Wash & Wear Shalwar Kameez",
+                    description: "Wrinkle-resistant stitched shalwar kameez crafted for formal and festive occasions.",
+                    src: "https://rangreza.net/cdn/shop/files/Men-Suits-Color-Green-Blended-Regular-Fit-SK-STY25-095-Front.webp?v=1777779661&width=1080",
+                    price: "5,890"
+                },
+                product3: {
+                    name: "Gul Ahmed Lawn Printed Kurta",
+                    description: "Soft cotton kurta with fresh seasonal print.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTORs-he6kbdDeuBTyfwUmacfEJRgAaNBFQeeMX9jgXJmI0pT0NEikQKs&s=10",
+                    price: "3,250"
+                },
+                product4: {
+                    name: "Gul Ahmed Embroidered Neckline Kurta",
+                    description: "Everyday stitched kurta with neat embroidery around the collar.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1DN6greho1OMNu36F4Zy3aPNiXG_r2XIfD7JxIhldOA&s",
+                    price: "4,150"
+                }
             },
-            product4: {
-                name: "Sapphire Wide-Leg Linen Pants",
-                description: "Breathable wide-leg trousers tailored in lightweight linen blend.",
-                src: "https://pk.sapphireonline.pk/dw/image/v2/BKSB_PRD/on/demandware.static/-/Sites-sapphire-master-catalog/default/dwb373cc98/images/May26/7thMay26/WBTM26V50011_999_2.JPG?sw=1000&sh=1200",
-                price: "3,290"
+            Outfitters: {
+                product1: {
+                    name: "Outfitters Casual Button Kurta",
+                    description: "Modern casual kurta with button placket for relaxed styling.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiAiKseytjyMsqBKqPdrhwbFidd4sYCMZXFJBz34UzIA&s",
+                    price: "3,390"
+                },
+                product2: {
+                    name: "Outfitters Linen Blend Tunic",
+                    description: "Breathable tunic top for warm afternoon outings.",
+                    src: "https://images.urbndata.com/is/image/UrbanOutfitters/68846294_031_d?$xlarge$&fit=constrain&qlt=80&wid=640",
+                    price: "3,690"
+                },
+                product3: {
+                    name: "Outfitters Textured Cotton Kurta",
+                    description: "Subtle slub-cotton kurta with side slits.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwzp3_OGQk3vTgFUCMOUEUkUDBagnjtqxV8BLLyJBkHA&s",
+                    price: "3,590"
+                },
+                product4: {
+                    name: "Outfitters Minimalist Tunic Top",
+                    description: "Simple everyday tunic for pairing with jeans or trousers.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFD2Kp7oggOPhRYMbeb2qHWyOV9Ehune18wpjMtVf21A&s",
+                    price: "2,890"
+                }
             }
         },
-        "Gul Ahmed": {
-            product1: {
-                name: "Gul Ahmed Printed Cambric Kurta",
-                description: "A lightweight printed kurta made for comfortable casual wear.",
-                src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8hgRPkKc_Nzv8G5_CzBYryoUcr8Z_YyMHzcABqMrR78Lk3f5RakJl2sKX&s=10",
-                price: "3,450"
+        bottomsAndTrousers: {
+            Khaadi: {
+                product1: {
+                    name: "Khaadi Straight Cambric Trousers",
+                    description: "Classic straight-cut cambric trousers designed for all-day comfort.",
+                    src: "https://int.stylo.pk/cdn/shop/files/PL607909_600x.webp?v=1788851090",
+                    price: "2,190"
+                },
+                product2: {
+                    name: "Khaadi Shalwar Tapered Pants",
+                    description: "Comfortable tailored trousers for kurtas and tunics.",
+                    src: "https://pk.khaadi.com/dw/image/v2/BJTG_PRD/on/demandware.static/-/Sites-khaadi-master-catalog/default/dwfd833c67/images/hi-res/25-09-12e2-05ta_multi_1.jpg?sw=800&sh=1200",
+                    price: "2,390"
+                },
+                product3: {
+                    name: "Khaadi Cotton Culottes",
+                    description: "Relaxed wide-cut cropped pants for airy comfort.",
+                    src: "https://us.khaadi.com/dw/image/v2/BJTG_PRD/on/demandware.static/-/Sites-khaadi-master-catalog/default/dwe0caa036/images/hi-res/t-a22-26-118fb2_multi_5.jpg?sw=800&sh=1200",
+                    price: "2,590"
+                },
+                product4: {
+                    name: "Khaadi Jacquard Cigarette Pants",
+                    description: "Neat cigarette trousers suitable for semi-formal wear.",
+                    src: "https://pk.khaadi.com/dw/image/v2/BJTG_PRD/on/demandware.static/-/Sites-khaadi-master-catalog/default/dwe69bcbbb/images/hi-res/drsn01c_multi_2.jpg?sw=800&sh=1200",
+                    price: "2,790"
+                }
             },
-            product2: {
-                name: "Gul Ahmed Chunri Lawn 3-Piece Suit",
-                description: "Traditional chunri-inspired lawn suit with vibrant colors and matching dupatta.",
-                src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTORs-he6kbdDeuBTyfwUmacfEJRgAaNBFQeeMX9jgXJmI0pT0NEikQKs&s=10",
-                price: "6,200"
+            Sapphire: {
+                product1: {
+                    name: "Sapphire Wide-Leg Linen Pants",
+                    description: "Breathable wide-leg trousers tailored in lightweight linen blend.",
+                    src: "https://pk.sapphireonline.pk/dw/image/v2/BKSB_PRD/on/demandware.static/-/Sites-sapphire-master-catalog/default/dwb373cc98/images/May26/7thMay26/WBTM26V50011_999_2.JPG?sw=1000&sh=1200",
+                    price: "3,290"
+                },
+                product2: {
+                    name: "Sapphire Grip Trousers",
+                    description: "Everyday stretch trousers easy to pair with lawn and viscose shirts.",
+                    src: "https://pk.sapphireonline.pk/dw/image/v2/BKSB_PRD/on/demandware.static/-/Sites-sapphire-master-catalog/default/dwf83e669e/images/July26/8thJuly26/WTOP26V60005_999_2.JPG?sw=1000&sh=1200",
+                    price: "1,990"
+                },
+                product3: {
+                    name: "Sapphire Straight Cotton Trousers",
+                    description: "Clean straight-leg cotton trousers with side pockets.",
+                    src: "https://pk.sapphireonline.pk/dw/image/v2/BKSB_PRD/on/demandware.static/-/Sites-sapphire-master-catalog/default/dw021c0d2a/images/Aug26/11thAug26Final/U3PEADD26V11_2.JPG?sw=1000&sh=1200",
+                    price: "2,490"
+                },
+                product4: {
+                    name: "Sapphire Relaxed Palazzo Pants",
+                    description: "Flowy palazzo bottoms for casual and festive outfits.",
+                    src: "https://sapphire-online.com/dw/image/v2/BKSB_PRD/on/demandware.static/-/Sites-sapphire-master-catalog/default/dwda784657/images/oct26/10OctRTW/3PCFC6CA017S_999_2.JPG?sw=1000&sh=1200",
+                    price: "3,190"
+                }
             },
-            product3: {
-                name: "Gul Ahmed Men Wash & Wear Shalwar Kameez",
-                description: "Wrinkle-resistant stitched shalwar kameez crafted for formal and festive occasions.",
-                src: "https://rangreza.net/cdn/shop/files/Men-Suits-Color-Green-Blended-Regular-Fit-SK-STY25-095-Front.webp?v=1777779661&width=1080",
-                price: "5,890"
+            Outfitters: {
+                product1: {
+                    name: "Outfitters Straight Fit Denim Jeans",
+                    description: "Everyday denim jeans with a straight cut and durable cotton blend.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwzp3_OGQk3vTgFUCMOUEUkUDBagnjtqxV8BLLyJBkHA&s",
+                    price: "4,800"
+                },
+                product2: {
+                    name: "Outfitters Twill Cargo Trousers",
+                    description: "Utility-style cargo pants with side flap pockets and relaxed fit.",
+                    src: "https://images.urbndata.com/is/image/UrbanOutfitters/68846294_031_d?$xlarge$&fit=constrain&qlt=80&wid=640",
+                    price: "4,690"
+                },
+                product3: {
+                    name: "Outfitters Slim Chino Pants",
+                    description: "Versatile cotton chinos for smart-casual daily wear.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiAiKseytjyMsqBKqPdrhwbFidd4sYCMZXFJBz34UzIA&s",
+                    price: "4,290"
+                },
+                product4: {
+                    name: "Outfitters Relaxed Jogger Pants",
+                    description: "Comfortable elastic-waist bottoms for casual outings.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFD2Kp7oggOPhRYMbeb2qHWyOV9Ehune18wpjMtVf21A&s",
+                    price: "3,590"
+                }
             },
-            product4: {
-                name: "Gul Ahmed Embroidered Khaddar Shawl Suit",
-                description: "Warm winter khaddar outfit paired with a woven shawl.",
-                src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1DN6greho1OMNu36F4Zy3aPNiXG_r2XIfD7JxIhldOA&s",
-                price: "6,950"
+            "Gul Ahmed": {
+                product1: {
+                    name: "Gul Ahmed Men Stitched Shalwar",
+                    description: "Neat wash-and-wear shalwar crafted for comfortable fit.",
+                    src: "https://rangreza.net/cdn/shop/files/Men-Suits-Color-Green-Blended-Regular-Fit-SK-STY25-095-Front.webp?v=1777779661&width=1080",
+                    price: "2,290"
+                },
+                product2: {
+                    name: "Gul Ahmed Printed Lawn Trousers",
+                    description: "Matching printed trousers for lawn kurtas.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8hgRPkKc_Nzv8G5_CzBYryoUcr8Z_YyMHzcABqMrR78Lk3f5RakJl2sKX&s=10",
+                    price: "1,890"
+                },
+                product3: {
+                    name: "Gul Ahmed Cambric Bootcut Pants",
+                    description: "Subtle flared cambric pants for everyday wear.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTORs-he6kbdDeuBTyfwUmacfEJRgAaNBFQeeMX9jgXJmI0pT0NEikQKs&s=10",
+                    price: "2,150"
+                },
+                product4: {
+                    name: "Gul Ahmed Khaddar Winter Trousers",
+                    description: "Warm woven khaddar trousers for colder days.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1DN6greho1OMNu36F4Zy3aPNiXG_r2XIfD7JxIhldOA&s",
+                    price: "2,490"
+                }
             }
         },
-        Outfitters: {
-            product1: {
-                name: "Outfitters Straight Fit Denim Jeans",
-                description: "Everyday denim jeans with a straight cut and durable cotton blend.",
-                src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwzp3_OGQk3vTgFUCMOUEUkUDBagnjtqxV8BLLyJBkHA&s",
-                price: "4,800"
+        westernAndCasual: {
+            Outfitters: {
+                product1: {
+                    name: "Outfitters Oversized Graphic T-Shirt",
+                    description: "A soft 100% cotton drop-shoulder tee with minimal front print.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiAiKseytjyMsqBKqPdrhwbFidd4sYCMZXFJBz34UzIA&s",
+                    price: "2,490"
+                },
+                product2: {
+                    name: "Outfitters Fleece Zip-Up Hoodie",
+                    description: "A cozy fleece-lined hoodie with front pockets for cool evenings.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFD2Kp7oggOPhRYMbeb2qHWyOV9Ehune18wpjMtVf21A&s",
+                    price: "4,490"
+                },
+                product3: {
+                    name: "Outfitters Button-Down Flannel Shirt",
+                    description: "Soft brushed shirt ideal for layering in cooler weather.",
+                    src: "https://images.urbndata.com/is/image/UrbanOutfitters/68846294_031_d?$xlarge$&fit=constrain&qlt=80&wid=640",
+                    price: "3,890"
+                },
+                product4: {
+                    name: "Outfitters Ribbed Crewneck Tee",
+                    description: "Everyday fitted t-shirt in breathable cotton jersey.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwzp3_OGQk3vTgFUCMOUEUkUDBagnjtqxV8BLLyJBkHA&s",
+                    price: "1,990"
+                }
             },
-            product2: {
-                name: "Outfitters Oversized Graphic T-Shirt",
-                description: "A soft 100% cotton drop-shoulder tee with minimal front print.",
-                src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiAiKseytjyMsqBKqPdrhwbFidd4sYCMZXFJBz34UzIA&s",
-                price: "2,490"
+            Sapphire: {
+                product1: {
+                    name: "Sapphire Relaxed Fit Cotton Shirt",
+                    description: "A classic button-down cotton shirt with a relaxed silhouette for everyday comfort.",
+                    src: "https://pk.sapphireonline.pk/dw/image/v2/BKSB_PRD/on/demandware.static/-/Sites-sapphire-master-catalog/default/dwf83e669e/images/July26/8thJuly26/WTOP26V60005_999_2.JPG?sw=1000&sh=1200",
+                    price: "3,990"
+                },
+                product2: {
+                    name: "Sapphire Knit Cardigan",
+                    description: "Lightweight button cardigan for casual layering.",
+                    src: "https://sapphire-online.com/dw/image/v2/BKSB_PRD/on/demandware.static/-/Sites-sapphire-master-catalog/default/dwda784657/images/oct26/10OctRTW/3PCFC6CA017S_999_2.JPG?sw=1000&sh=1200",
+                    price: "4,590"
+                },
+                product3: {
+                    name: "Sapphire Poplin Utility Shirt",
+                    description: "Crisp cotton shirt with pocket details for daily wear.",
+                    src: "https://pk.sapphireonline.pk/dw/image/v2/BKSB_PRD/on/demandware.static/-/Sites-sapphire-master-catalog/default/dwb373cc98/images/May26/7thMay26/WBTM26V50011_999_2.JPG?sw=1000&sh=1200",
+                    price: "3,690"
+                },
+                product4: {
+                    name: "Sapphire Basic Cotton Tee",
+                    description: "Soft everyday t-shirt in clean neutral tones.",
+                    src: "https://pk.sapphireonline.pk/dw/image/v2/BKSB_PRD/on/demandware.static/-/Sites-sapphire-master-catalog/default/dw021c0d2a/images/Aug26/11thAug26Final/U3PEADD26V11_2.JPG?sw=1000&sh=1200",
+                    price: "1,790"
+                }
             },
-            product3: {
-                name: "Outfitters Fleece Zip-Up Hoodie",
-                description: "A cozy fleece-lined hoodie with front pockets for cool evenings.",
-                src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFD2Kp7oggOPhRYMbeb2qHWyOV9Ehune18wpjMtVf21A&s",
-                price: "4,490"
+            Khaadi: {
+                product1: {
+                    name: "Khaadi Relaxed Shirt Top",
+                    description: "Easygoing casual shirt crafted from breathable cotton.",
+                    src: "https://us.khaadi.com/dw/image/v2/BJTG_PRD/on/demandware.static/-/Sites-khaadi-master-catalog/default/dwe0caa036/images/hi-res/t-a22-26-118fb2_multi_5.jpg?sw=800&sh=1200",
+                    price: "3,490"
+                },
+                product2: {
+                    name: "Khaadi Woven Shawl Poncho",
+                    description: "Cozy wrap-style poncho for cool mornings and evenings.",
+                    src: "https://pk.khaadi.com/dw/image/v2/BJTG_PRD/on/demandware.static/-/Sites-khaadi-master-catalog/default/dwe69bcbbb/images/hi-res/drsn01c_multi_2.jpg?sw=800&sh=1200",
+                    price: "4,690"
+                },
+                product3: {
+                    name: "Khaadi Printed Cotton Top",
+                    description: "Lightweight top with subtle geometric print.",
+                    src: "https://pk.khaadi.com/dw/image/v2/BJTG_PRD/on/demandware.static/-/Sites-khaadi-master-catalog/default/dwfd833c67/images/hi-res/25-09-12e2-05ta_multi_1.jpg?sw=800&sh=1200",
+                    price: "3,190"
+                },
+                product4: {
+                    name: "Khaadi Classic Cotton Tee",
+                    description: "Comfortable basic tee for casual pairing.",
+                    src: "https://int.stylo.pk/cdn/shop/files/PL607909_600x.webp?v=1788851090",
+                    price: "1,890"
+                }
             },
-            product4: {
-                name: "Outfitters Twill Cargo Trousers",
-                description: "Utility-style cargo pants with side flap pockets and relaxed fit.",
-                src: "https://images.urbndata.com/is/image/UrbanOutfitters/68846294_031_d?$xlarge$&fit=constrain&qlt=80&wid=640",
-                price: "4,690"
+            "Gul Ahmed": {
+                product1: {
+                    name: "Gul Ahmed Men Casual Polo",
+                    description: "Breathable pique polo shirt for smart-casual outings.",
+                    src: "https://rangreza.net/cdn/shop/files/Men-Suits-Color-Green-Blended-Regular-Fit-SK-STY25-095-Front.webp?v=1777779661&width=1080",
+                    price: "2,790"
+                },
+                product2: {
+                    name: "Gul Ahmed Women Cotton Top",
+                    description: "Soft casual top designed for everyday comfort.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8hgRPkKc_Nzv8G5_CzBYryoUcr8Z_YyMHzcABqMrR78Lk3f5RakJl2sKX&s=10",
+                    price: "2,650"
+                },
+                product3: {
+                    name: "Gul Ahmed Light Winter Sweater",
+                    description: "Comfortable knit pullover for mild winter days.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1DN6greho1OMNu36F4Zy3aPNiXG_r2XIfD7JxIhldOA&s",
+                    price: "4,350"
+                },
+                product4: {
+                    name: "Gul Ahmed Casual Printed Shirt",
+                    description: "Everyday printed shirt with neat collar finish.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTORs-he6kbdDeuBTyfwUmacfEJRgAaNBFQeeMX9jgXJmI0pT0NEikQKs&s=10",
+                    price: "2,950"
+                }
             }
         }
     },
     footwear: {
-        Nike: {
-            product1: {
-                name: "Nike Revolution 7 Running Shoes",
-                description: "Lightweight everyday running shoes with cushioned foam midsoles for daily comfort.",
-                src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm3fw28wGvxZR4ePpmGZmROe-l3OmbT9Tgix7kxuYXDcm2kkwlosv01VAt&s=10",
-                price: "18,900"
+        runningAndSneakers: {
+            Nike: {
+                product1: {
+                    name: "Nike Revolution 7 Running Shoes",
+                    description: "Lightweight everyday running shoes with cushioned foam midsoles for daily comfort.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm3fw28wGvxZR4ePpmGZmROe-l3OmbT9Tgix7kxuYXDcm2kkwlosv01VAt&s=10",
+                    price: "18,900"
+                },
+                product2: {
+                    name: "Nike Court Vision Low Sneakers",
+                    description: "Classic basketball-inspired low-top sneakers with crisp synthetic leather upper.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8djCTsO2U92MxzM7H0blV5fXFpf7SPeL6u7Fj2iRI3qCH15pgqCY1nzCH&s=10",
+                    price: "22,500"
+                },
+                product3: {
+                    name: "Nike Downshifter 13 Road Runners",
+                    description: "Breathable mesh running shoes offering responsive support for daily walks and runs.",
+                    src: "https://www.nike.sa/dw/image/v2/BDVB_PRD/on/demandware.static/-/Sites-akeneo-master-catalog/default/dw3311dfb0/nk/faf/9/f/4/9/d/faf9f49d_3136_4a20_b58b_e13dcd9f0e2d.jpg?sw=700&sh=700&sm=fit&q=100&strip=false",
+                    price: "19,800"
+                },
+                product4: {
+                    name: "Nike Initiator Training Sneakers",
+                    description: "Supportive athletic sneakers with breathable mesh and cushioned heel.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm3fw28wGvxZR4ePpmGZmROe-l3OmbT9Tgix7kxuYXDcm2kkwlosv01VAt&s=10",
+                    price: "21,000"
+                }
             },
-            product2: {
-                name: "Nike Court Vision Low Sneakers",
-                description: "Classic basketball-inspired low-top sneakers with crisp synthetic leather upper.",
-                src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8djCTsO2U92MxzM7H0blV5fXFpf7SPeL6u7Fj2iRI3qCH15pgqCY1nzCH&s=10",
-                price: "22,500"
+            Adidas: {
+                product1: {
+                    name: "Adidas Duramo SL Sneakers",
+                    description: "Versatile athletic sneakers with responsive cushioning for walks and workouts.",
+                    src: "https://d16aymak0y9zsb.cloudfront.net/Sportsplus/product/1080x1080/16042025/IH8218_1_1744789479-111808754905.jpg",
+                    price: "16,500"
+                },
+                product2: {
+                    name: "Adidas Grand Court 2.0 Shoes",
+                    description: "Clean court-style sneakers featuring signature 3-Stripes and cushioned sockliner.",
+                    src: "https://d16aymak0y9zsb.cloudfront.net/Sportsplus/product/1080x1080/21022024/GW9261_1_1703767802-1486336945551.jpg",
+                    price: "19,200"
+                },
+                product3: {
+                    name: "Adidas Runfalcon 3.0 Running Shoes",
+                    description: "Supportive running shoes with Cloudfoam midsole and durable rubber outsole.",
+                    src: "https://d16aymak0y9zsb.cloudfront.net/Sportsplus/product/1080x1080/21022024/IF2339_1_1703765489-1341502323290.jpg",
+                    price: "17,900"
+                },
+                product4: {
+                    name: "Adidas Advantage Lifestyle Shoes",
+                    description: "Low-profile everyday sneakers easy to pair with casual outfits.",
+                    src: "https://d16aymak0y9zsb.cloudfront.net/Sportsplus/product/1080x1080/16042025/IH8218_1_1744789479-111808754905.jpg",
+                    price: "18,400"
+                }
             },
-            product3: {
-                name: "Nike Victori One Slide Sandals",
-                description: "Soft foam slides with contoured footbed for post-workout or casual wear.",
-                src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYdBnrDf2YEGSWQI74LVQBZXF8kpqbe6PtxTyrAwGWiEsthDp2pXkx3PaO&s=10",
-                price: "8,400"
+            Bata: {
+                product1: {
+                    name: "Bata Power Walking Sneakers",
+                    description: "Breathable everyday sneakers with flexible sole for lightweight comfort.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF6erEhE8DoB65n2DKzkgJEVmY8KZQJHXYEFz7KFFn1QSWXlvCykPmiME&s=10",
+                    price: "4,990"
+                },
+                product2: {
+                    name: "Bata North Star Lace-Up Shoes",
+                    description: "Casual lace-up shoes for daily errands and light walks.",
+                    src: "https://www.bata.com.pk/cdn/shop/files/603-9550_1_1.webp?v=1762946004",
+                    price: "4,690"
+                },
+                product3: {
+                    name: "Bata Active Mesh Runners",
+                    description: "Lightweight mesh running shoes with cushioned footbed.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF6erEhE8DoB65n2DKzkgJEVmY8KZQJHXYEFz7KFFn1QSWXlvCykPmiME&s=10",
+                    price: "5,290"
+                },
+                product4: {
+                    name: "Bata Street Court Sneakers",
+                    description: "Clean everyday sneakers with durable rubber outsole.",
+                    src: "https://www.bata.com.pk/cdn/shop/files/551-8912-_1.webp?v=1764745399",
+                    price: "4,850"
+                }
             },
-            product4: {
-                name: "Nike Downshifter 13 Road Runners",
-                description: "Breathable mesh running shoes offering responsive support for daily walks and runs.",
-                src: "https://www.nike.sa/dw/image/v2/BDVB_PRD/on/demandware.static/-/Sites-akeneo-master-catalog/default/dw3311dfb0/nk/faf/9/f/4/9/d/faf9f49d_3136_4a20_b58b_e13dcd9f0e2d.jpg?sw=700&sh=700&sm=fit&q=100&strip=false",
-                price: "19,800"
+            Ndure: {
+                product1: {
+                    name: "Ndure Everyday Canvas Slip-Ons",
+                    description: "Lightweight canvas casual shoes easy to pair with jeans or chinos.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-ANLJ13auNxOurugCGa-CuiPV5ZMoH8fpnrP057hz9Q&s",
+                    price: "3,490"
+                },
+                product2: {
+                    name: "Ndure Sporty Lace Sneakers",
+                    description: "Everyday casual sneakers with padded collar for comfort.",
+                    src: "https://cdn.shopify.com/s/files/1/0371/5416/0772/files/2_b8e775d6-0d5e-4546-86c6-9036527c1897.png?v=1766570687",
+                    price: "4,150"
+                },
+                product3: {
+                    name: "Ndure Knit Walking Shoes",
+                    description: "Flexible knit-upper shoes designed for daily walking.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-ANLJ13auNxOurugCGa-CuiPV5ZMoH8fpnrP057hz9Q&s",
+                    price: "3,890"
+                },
+                product4: {
+                    name: "Ndure Casual Court Shoes",
+                    description: "Simple low-top shoes for relaxed daily wear.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBOd-cC2wpzr1OyAdQqaIsbZkCYO2b0brCts2HMR-mfA&s",
+                    price: "3,990"
+                }
             }
         },
-        Bata: {
-            product1: {
-                name: "Bata Comfit Slip-On Loafers",
-                description: "Comfortable slip-on shoes with cushioned insoles designed for regular daily walking.",
-                src: "https://www.bata.com.pk/cdn/shop/files/603-9550_1_1.webp?v=1762946004",
-                price: "4,500"
+        formalAndLoafers: {
+            Bata: {
+                product1: {
+                    name: "Bata Comfit Slip-On Loafers",
+                    description: "Comfortable slip-on shoes with cushioned insoles designed for regular daily walking.",
+                    src: "https://www.bata.com.pk/cdn/shop/files/603-9550_1_1.webp?v=1762946004",
+                    price: "4,500"
+                },
+                product2: {
+                    name: "Bata Formal Leather Oxford Shoes",
+                    description: "Polished lace-up formal shoes built for office and formal events.",
+                    src: "https://www.bata.com/dw/image/v2/BCLG_PRD/on/demandware.static/-/Sites-bata-in-master-catalog/default/dwd1a10729/images/large/8316471_7.jpeg?sw=620%20620w",
+                    price: "6,200"
+                },
+                product3: {
+                    name: "Bata Women Block Heel Pumps",
+                    description: "Classic closed-toe pumps with a stable low block heel for all-day wear.",
+                    src: "https://www.bata.com.pk/cdn/shop/files/551-8912-_1.webp?v=1764745399",
+                    price: "3,890"
+                },
+                product4: {
+                    name: "Bata Derby Office Shoes",
+                    description: "Smart lace-up dress shoes suited for office and meetings.",
+                    src: "https://www.bata.com/dw/image/v2/BCLG_PRD/on/demandware.static/-/Sites-bata-in-master-catalog/default/dwd1a10729/images/large/8316471_7.jpeg?sw=620%20620w",
+                    price: "5,950"
+                }
             },
-            product2: {
-                name: "Bata Formal Leather Oxford Shoes",
-                description: "Polished lace-up formal shoes built for office and formal events.",
-                src: "https://www.bata.com/dw/image/v2/BCLG_PRD/on/demandware.static/-/Sites-bata-in-master-catalog/default/dwd1a10729/images/large/8316471_7.jpeg?sw=620%20620w",
-                price: "6,200"
+            Ndure: {
+                product1: {
+                    name: "Ndure Leather Penny Loafers",
+                    description: "Smart slip-on loafers for formal and semi-formal wear.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBOd-cC2wpzr1OyAdQqaIsbZkCYO2b0brCts2HMR-mfA&s",
+                    price: "4,790"
+                },
+                product2: {
+                    name: "Ndure Formal Lace-Up Shoes",
+                    description: "Clean dress shoes with cushioned inner sole.",
+                    src: "https://cdn.shopify.com/s/files/1/0371/5416/0772/files/2_b8e775d6-0d5e-4546-86c6-9036527c1897.png?v=1766570687",
+                    price: "5,150"
+                },
+                product3: {
+                    name: "Ndure Women Low Heel Court Shoes",
+                    description: "Refined pointed-toe court shoes for formal occasions.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbvjeWDujmmdYRdf_zbRcUEyPRb7VDPTLdHbT43L8Z8w&s",
+                    price: "3,950"
+                },
+                product4: {
+                    name: "Ndure Monk Strap Dress Shoes",
+                    description: "Buckle-strap formal shoes for weddings and events.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-ANLJ13auNxOurugCGa-CuiPV5ZMoH8fpnrP057hz9Q&s",
+                    price: "5,450"
+                }
             },
-            product3: {
-                name: "Bata Power Walking Sneakers",
-                description: "Breathable everyday sneakers with flexible sole for lightweight comfort.",
-                src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF6erEhE8DoB65n2DKzkgJEVmY8KZQJHXYEFz7KFFn1QSWXlvCykPmiME&s=10",
-                price: "4,990"
+            Nike: {
+                product1: {
+                    name: "Nike Blazer Mid Smart Casual",
+                    description: "Structured retro-inspired shoes for smart-casual styling.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8djCTsO2U92MxzM7H0blV5fXFpf7SPeL6u7Fj2iRI3qCH15pgqCY1nzCH&s=10",
+                    price: "24,500"
+                },
+                product2: {
+                    name: "Nike Killshot Low Casual",
+                    description: "Clean low-profile shoes easy to pair with chinos.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm3fw28wGvxZR4ePpmGZmROe-l3OmbT9Tgix7kxuYXDcm2kkwlosv01VAt&s=10",
+                    price: "23,000"
+                },
+                product3: {
+                    name: "Nike Court Legacy Dress-Down",
+                    description: "Versatile everyday court shoes with crisp upper.",
+                    src: "https://www.nike.sa/dw/image/v2/BDVB_PRD/on/demandware.static/-/Sites-akeneo-master-catalog/default/dw3311dfb0/nk/faf/9/f/4/9/d/faf9f49d_3136_4a20_b58b_e13dcd9f0e2d.jpg?sw=700&sh=700&sm=fit&q=100&strip=false",
+                    price: "20,500"
+                },
+                product4: {
+                    name: "Nike SB Chron Smart Skate",
+                    description: "Sleek casual shoes with cushioned insole.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYdBnrDf2YEGSWQI74LVQBZXF8kpqbe6PtxTyrAwGWiEsthDp2pXkx3PaO&s=10",
+                    price: "19,500"
+                }
             },
-            product4: {
-                name: "Bata Women Block Heel Pumps",
-                description: "Classic closed-toe pumps with a stable low block heel for all-day wear.",
-                src: "https://www.bata.com.pk/cdn/shop/files/551-8912-_1.webp?v=1764745399",
-                price: "3,890"
+            Adidas: {
+                product1: {
+                    name: "Adidas Samba OG Smart Casual",
+                    description: "Iconic low-profile shoes suited for smart-casual outfits.",
+                    src: "https://d16aymak0y9zsb.cloudfront.net/Sportsplus/product/1080x1080/21022024/GW9261_1_1703767802-1486336945551.jpg",
+                    price: "25,000"
+                },
+                product2: {
+                    name: "Adidas Stan Smith Minimalist",
+                    description: "Clean leather-look everyday shoes for casual office wear.",
+                    src: "https://d16aymak0y9zsb.cloudfront.net/Sportsplus/product/1080x1080/16042025/IH8218_1_1744789479-111808754905.jpg",
+                    price: "21,500"
+                },
+                product3: {
+                    name: "Adidas Gazelle Indoor Casual",
+                    description: "Textured upper lifestyle shoes with classic silhouette.",
+                    src: "https://d16aymak0y9zsb.cloudfront.net/Sportsplus/product/1080x1080/21022024/IF2339_1_1703765489-1341502323290.jpg",
+                    price: "23,800"
+                },
+                product4: {
+                    name: "Adidas VL Court Clean Low",
+                    description: "Everyday low-top shoes with comfortable lining.",
+                    src: "https://d16aymak0y9zsb.cloudfront.net/Sportsplus/product/1080x1080/26032024/F35542_1_1703771703-140220505792.jpg",
+                    price: "17,200"
+                }
             }
         },
-        Adidas: {
-            product1: {
-                name: "Adidas Duramo SL Sneakers",
-                description: "Versatile athletic sneakers with responsive cushioning for walks and workouts.",
-                src: "https://d16aymak0y9zsb.cloudfront.net/Sportsplus/product/1080x1080/16042025/IH8218_1_1744789479-111808754905.jpg",
-                price: "16,500"
+        sandalsAndSlides: {
+            Ndure: {
+                product1: {
+                    name: "Ndure Leather Casual Sandals",
+                    description: "Open-toe casual sandals with a supportive footbed for warm weather.",
+                    src: "https://cdn.shopify.com/s/files/1/0371/5416/0772/files/2_b8e775d6-0d5e-4546-86c6-9036527c1897.png?v=1766570687",
+                    price: "3,750"
+                },
+                product2: {
+                    name: "Ndure Men Peshawari Chappal",
+                    description: "Traditional handcrafted Peshawari sandals with adjustable buckle strap.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBOd-cC2wpzr1OyAdQqaIsbZkCYO2b0brCts2HMR-mfA&s",
+                    price: "4,200"
+                },
+                product3: {
+                    name: "Ndure Women Embellished Kolhapuri Flats",
+                    description: "Festive flat sandals featuring subtle metallic detailing and padded sole.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbvjeWDujmmdYRdf_zbRcUEyPRb7VDPTLdHbT43L8Z8w&s",
+                    price: "3,190"
+                },
+                product4: {
+                    name: "Ndure Cushioned Strap Sandals",
+                    description: "Everyday strap sandals for relaxed warm-weather wear.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-ANLJ13auNxOurugCGa-CuiPV5ZMoH8fpnrP057hz9Q&s",
+                    price: "3,350"
+                }
             },
-            product2: {
-                name: "Adidas Grand Court 2.0 Shoes",
-                description: "Clean court-style sneakers featuring signature 3-Stripes and cushioned sockliner.",
-                src: "https://d16aymak0y9zsb.cloudfront.net/Sportsplus/product/1080x1080/21022024/GW9261_1_1703767802-1486336945551.jpg",
-                price: "19,200"
+            Nike: {
+                product1: {
+                    name: "Nike Victori One Slide Sandals",
+                    description: "Soft foam slides with contoured footbed for post-workout or casual wear.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYdBnrDf2YEGSWQI74LVQBZXF8kpqbe6PtxTyrAwGWiEsthDp2pXkx3PaO&s=10",
+                    price: "8,400"
+                },
+                product2: {
+                    name: "Nike Calm Recovery Slides",
+                    description: "Contoured foam slides for comfortable indoor and outdoor relaxation.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYdBnrDf2YEGSWQI74LVQBZXF8kpqbe6PtxTyrAwGWiEsthDp2pXkx3PaO&s=10",
+                    price: "9,200"
+                },
+                product3: {
+                    name: "Nike Canyon Outdoor Sandals",
+                    description: "Adjustable strap sandals with durable tread.",
+                    src: "https://www.nike.sa/dw/image/v2/BDVB_PRD/on/demandware.static/-/Sites-akeneo-master-catalog/default/dw3311dfb0/nk/faf/9/f/4/9/d/faf9f49d_3136_4a20_b58b_e13dcd9f0e2d.jpg?sw=700&sh=700&sm=fit&q=100&strip=false",
+                    price: "14,500"
+                },
+                product4: {
+                    name: "Nike Offcourt Duo Slides",
+                    description: "Soft dual-strap slides for casual everyday comfort.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYdBnrDf2YEGSWQI74LVQBZXF8kpqbe6PtxTyrAwGWiEsthDp2pXkx3PaO&s=10",
+                    price: "8,900"
+                }
             },
-            product3: {
-                name: "Adidas Adilette Aqua Slides",
-                description: "Quick-drying slip-on slides with soft Cloudfoam footbed.",
-                src: "https://d16aymak0y9zsb.cloudfront.net/Sportsplus/product/1080x1080/26032024/F35542_1_1703771703-140220505792.jpg",
-                price: "7,800"
+            Adidas: {
+                product1: {
+                    name: "Adidas Adilette Aqua Slides",
+                    description: "Quick-drying slip-on slides with soft Cloudfoam footbed.",
+                    src: "https://d16aymak0y9zsb.cloudfront.net/Sportsplus/product/1080x1080/26032024/F35542_1_1703771703-140220505792.jpg",
+                    price: "7,800"
+                },
+                product2: {
+                    name: "Adidas Adilette Comfort Slides",
+                    description: "Cloudfoam footbed slides for everyday lounging and errands.",
+                    src: "https://d16aymak0y9zsb.cloudfront.net/Sportsplus/product/1080x1080/26032024/F35542_1_1703771703-140220505792.jpg",
+                    price: "8,600"
+                },
+                product3: {
+                    name: "Adidas Terrex Hydro Sandals",
+                    description: "Strap sandals built for warm weather and outdoor walks.",
+                    src: "https://d16aymak0y9zsb.cloudfront.net/Sportsplus/product/1080x1080/16042025/IH8218_1_1744789479-111808754905.jpg",
+                    price: "11,400"
+                },
+                product4: {
+                    name: "Adidas Adilette Shower Slides",
+                    description: "Lightweight slip-on slides with classic 3-Stripes band.",
+                    src: "https://d16aymak0y9zsb.cloudfront.net/Sportsplus/product/1080x1080/26032024/F35542_1_1703771703-140220505792.jpg",
+                    price: "7,400"
+                }
             },
-            product4: {
-                name: "Adidas Runfalcon 3.0 Running Shoes",
-                description: "Supportive running shoes with Cloudfoam midsole and durable rubber outsole.",
-                src: "https://d16aymak0y9zsb.cloudfront.net/Sportsplus/product/1080x1080/21022024/IF2339_1_1703765489-1341502323290.jpg",
-                price: "17,900"
+            Bata: {
+                product1: {
+                    name: "Bata Cushioned Daily Sandals",
+                    description: "Everyday open-toe sandals with soft footbed.",
+                    src: "https://www.bata.com.pk/cdn/shop/files/603-9550_1_1.webp?v=1762946004",
+                    price: "2,890"
+                },
+                product2: {
+                    name: "Bata Women Strap Flat Sandals",
+                    description: "Simple flat sandals for warm daytime wear.",
+                    src: "https://www.bata.com.pk/cdn/shop/files/551-8912-_1.webp?v=1764745399",
+                    price: "2,650"
+                },
+                product3: {
+                    name: "Bata Men Buckle Sandals",
+                    description: "Adjustable strap sandals for casual comfort.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF6erEhE8DoB65n2DKzkgJEVmY8KZQJHXYEFz7KFFn1QSWXlvCykPmiME&s=10",
+                    price: "3,150"
+                },
+                product4: {
+                    name: "Bata Soft Slide Sandals",
+                    description: "Lightweight slip-on sandals for home and quick trips.",
+                    src: "https://www.bata.com/dw/image/v2/BCLG_PRD/on/demandware.static/-/Sites-bata-in-master-catalog/default/dwd1a10729/images/large/8316471_7.jpeg?sw=620%20620w",
+                    price: "2,450"
+                }
             }
         },
-        Ndure: {
-            product1: {
-                name: "Ndure Leather Casual Sandals",
-                description: "Open-toe casual sandals with a supportive footbed for warm weather.",
-                src: "https://cdn.shopify.com/s/files/1/0371/5416/0772/files/2_b8e775d6-0d5e-4546-86c6-9036527c1897.png?v=1766570687",
-                price: "3,750"
+        ethnicFootwear: {
+            Ndure: {
+                product1: {
+                    name: "Ndure Men Peshawari Chappal",
+                    description: "Traditional handcrafted Peshawari sandals with adjustable buckle strap.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBOd-cC2wpzr1OyAdQqaIsbZkCYO2b0brCts2HMR-mfA&s",
+                    price: "4,200"
+                },
+                product2: {
+                    name: "Ndure Women Embellished Kolhapuri Flats",
+                    description: "Festive flat sandals featuring subtle metallic detailing and padded sole.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbvjeWDujmmdYRdf_zbRcUEyPRb7VDPTLdHbT43L8Z8w&s",
+                    price: "3,190"
+                },
+                product3: {
+                    name: "Ndure Embroidered Festive Khussa",
+                    description: "Traditional slip-on flats paired nicely with shalwar kameez and suits.",
+                    src: "https://cdn.shopify.com/s/files/1/0371/5416/0772/files/2_b8e775d6-0d5e-4546-86c6-9036527c1897.png?v=1766570687",
+                    price: "3,650"
+                },
+                product4: {
+                    name: "Ndure Classic Leather Khussa",
+                    description: "Handcrafted traditional flats for festive gatherings.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-ANLJ13auNxOurugCGa-CuiPV5ZMoH8fpnrP057hz9Q&s",
+                    price: "3,450"
+                }
             },
-            product2: {
-                name: "Ndure Men Peshawari Chappal",
-                description: "Traditional handcrafted Peshawari sandals with adjustable buckle strap.",
-                src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBOd-cC2wpzr1OyAdQqaIsbZkCYO2b0brCts2HMR-mfA&s",
-                price: "4,200"
+            Bata: {
+                product1: {
+                    name: "Bata Women Festive Flat Sandals",
+                    description: "Decorative flat sandals suited for shalwar kameez and lawn outfits.",
+                    src: "https://www.bata.com.pk/cdn/shop/files/551-8912-_1.webp?v=1764745399",
+                    price: "3,290"
+                },
+                product2: {
+                    name: "Bata Men Ethnic Slip-On Chappal",
+                    description: "Traditional style slip-on sandals with cushioned insole.",
+                    src: "https://www.bata.com.pk/cdn/shop/files/603-9550_1_1.webp?v=1762946004",
+                    price: "3,790"
+                },
+                product3: {
+                    name: "Bata Embroidered Bridal Flats",
+                    description: "Soft-soled festive flats with delicate detailing.",
+                    src: "https://www.bata.com/dw/image/v2/BCLG_PRD/on/demandware.static/-/Sites-bata-in-master-catalog/default/dwd1a10729/images/large/8316471_7.jpeg?sw=620%20620w",
+                    price: "3,590"
+                },
+                product4: {
+                    name: "Bata Classic Peshawari Style",
+                    description: "Everyday traditional sandals with sturdy sole.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF6erEhE8DoB65n2DKzkgJEVmY8KZQJHXYEFz7KFFn1QSWXlvCykPmiME&s=10",
+                    price: "3,990"
+                }
             },
-            product3: {
-                name: "Ndure Women Embellished Kolhapuri Flats",
-                description: "Festive flat sandals featuring subtle metallic detailing and padded sole.",
-                src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbvjeWDujmmdYRdf_zbRcUEyPRb7VDPTLdHbT43L8Z8w&s",
-                price: "3,190"
+            Nike: {
+                product1: {
+                    name: "Nike Fusion Kurta Pairing Sneakers",
+                    description: "Clean neutral sneakers worn casually with kurta outfits.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm3fw28wGvxZR4ePpmGZmROe-l3OmbT9Tgix7kxuYXDcm2kkwlosv01VAt&s=10",
+                    price: "19,400"
+                },
+                product2: {
+                    name: "Nike Slip-On Festive Slide",
+                    description: "Easy slide-on footwear for relaxed festive days.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYdBnrDf2YEGSWQI74LVQBZXF8kpqbe6PtxTyrAwGWiEsthDp2pXkx3PaO&s=10",
+                    price: "8,700"
+                },
+                product3: {
+                    name: "Nike Heritage Low Casual",
+                    description: "Simple low-cut shoes in versatile shades.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8djCTsO2U92MxzM7H0blV5fXFpf7SPeL6u7Fj2iRI3qCH15pgqCY1nzCH&s=10",
+                    price: "21,800"
+                },
+                product4: {
+                    name: "Nike Breeze Everyday Runners",
+                    description: "Lightweight shoes for long festive walking days.",
+                    src: "https://www.nike.sa/dw/image/v2/BDVB_PRD/on/demandware.static/-/Sites-akeneo-master-catalog/default/dw3311dfb0/nk/faf/9/f/4/9/d/faf9f49d_3136_4a20_b58b_e13dcd9f0e2d.jpg?sw=700&sh=700&sm=fit&q=100&strip=false",
+                    price: "18,600"
+                }
             },
-            product4: {
-                name: "Ndure Everyday Canvas Slip-Ons",
-                description: "Lightweight canvas casual shoes easy to pair with jeans or chinos.",
-                src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-ANLJ13auNxOurugCGa-CuiPV5ZMoH8fpnrP057hz9Q&s",
-                price: "3,490"
+            Adidas: {
+                product1: {
+                    name: "Adidas Adilette Festive Slide",
+                    description: "Comfortable slides for casual festive wear.",
+                    src: "https://d16aymak0y9zsb.cloudfront.net/Sportsplus/product/1080x1080/26032024/F35542_1_1703771703-140220505792.jpg",
+                    price: "8,100"
+                },
+                product2: {
+                    name: "Adidas Classic Court Low",
+                    description: "Versatile low-profile sneakers in clean colors.",
+                    src: "https://d16aymak0y9zsb.cloudfront.net/Sportsplus/product/1080x1080/21022024/GW9261_1_1703767802-1486336945551.jpg",
+                    price: "19,000"
+                },
+                product3: {
+                    name: "Adidas Comfort Slip-On",
+                    description: "Easy slip-on footwear for relaxed days.",
+                    src: "https://d16aymak0y9zsb.cloudfront.net/Sportsplus/product/1080x1080/16042025/IH8218_1_1744789479-111808754905.jpg",
+                    price: "16,900"
+                },
+                product4: {
+                    name: "Adidas Everyday Cloudfoam Shoe",
+                    description: "Soft-cushioned shoes for extended wear.",
+                    src: "https://d16aymak0y9zsb.cloudfront.net/Sportsplus/product/1080x1080/21022024/IF2339_1_1703765489-1341502323290.jpg",
+                    price: "17,500"
+                }
             }
         }
     },
     accessories: {
-        Casio: {
-            product1: {
-                name: "Casio Vintage Digital Watch A158WA",
-                description: "A classic retro digital wristwatch with stopwatch, alarm, and stainless steel band.",
-                src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE5XCE4-Sj3VAb9esqF8qZ9TwBUjM2fjdvTYXDFUW6DW14oDAH4KYsYTly&s=10",
-                price: "8,200"
+        watches: {
+            Casio: {
+                product1: {
+                    name: "Casio Vintage Digital Watch A158WA",
+                    description: "A classic retro digital wristwatch with stopwatch, alarm, and stainless steel band.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE5XCE4-Sj3VAb9esqF8qZ9TwBUjM2fjdvTYXDFUW6DW14oDAH4KYsYTly&s=10",
+                    price: "8,200"
+                },
+                product2: {
+                    name: "Casio Enticer Analog Leather Watch",
+                    description: "Minimalist analog dial watch paired with a genuine leather strap.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm4UwRxJ6NbX_AwdEt7gxqq3wFLBKL7e2-Fu-m5eOV-lx3VA1a5P4KFnY&s=10",
+                    price: "11,500"
+                },
+                product3: {
+                    name: "Casio G-Shock GA-2100 Watch",
+                    description: "Shock-resistant octagonal sports watch with 200-meter water resistance.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVEW2oQYM-0rxscP_LYpMTlhW8RaVdiewWvfmig6HhpA&s=10",
+                    price: "28,500"
+                },
+                product4: {
+                    name: "Casio Classic Resin Strap Watch F-91W",
+                    description: "Lightweight everyday digital timepiece with LED light and daily alarm.",
+                    src: "https://watchcentre.pk/wp-content/uploads/2022/11/casio-f-91w-3d-mens-digital-black-resin-watch-510x510.jpg",
+                    price: "5,400"
+                }
             },
-            product2: {
-                name: "Casio Enticer Analog Leather Watch",
-                description: "Minimalist analog dial watch paired with a genuine leather strap.",
-                src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm4UwRxJ6NbX_AwdEt7gxqq3wFLBKL7e2-Fu-m5eOV-lx3VA1a5P4KFnY&s=10",
-                price: "11,500"
+            Jafferjees: {
+                product1: {
+                    name: "Jafferjees Classic Dress Watch",
+                    description: "Refined strap wristwatch suited for formal and office wear.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRkbGkKYnZKrZNU90KN47wnjl9_OV9g9xCMAg5KdUfaOy4GwrqK4x17F9P&s=10",
+                    price: "14,500"
+                },
+                product2: {
+                    name: "Jafferjees Leather Band Timepiece",
+                    description: "Analog watch paired with a supple stitched leather strap.",
+                    src: "https://cdn.shopify.com/s/files/1/0639/2909/0243/files/5677-01-1.jpg?v=1762777254",
+                    price: "16,200"
+                },
+                product3: {
+                    name: "Jafferjees Minimalist Dial Watch",
+                    description: "Clean dial watch for everyday business-casual styling.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR9sOuEXCabdc6cF0CtbernVrzqh-5CpGVuO7Kz5gICw&s=10",
+                    price: "13,800"
+                },
+                product4: {
+                    name: "Jafferjees Gift Box Watch Set",
+                    description: "Presentation-boxed wristwatch for special occasions.",
+                    src: "https://jafferjees.com/cdn/shop/files/1_10_1_2.jpg?v=1746990273",
+                    price: "18,400"
+                }
             },
-            product3: {
-                name: "Casio G-Shock GA-2100 Watch",
-                description: "Shock-resistant octagonal sports watch with 200-meter water resistance.",
-                src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVEW2oQYM-0rxscP_LYpMTlhW8RaVdiewWvfmig6HhpA&s=10",
-                price: "28,500"
+            "Charles & Keith": {
+                product1: {
+                    name: "Charles & Keith Chain Link Watch",
+                    description: "Stylish metallic strap watch for everyday dress-up.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQNeGSKgatWslB5oYJBpV-pOxVoYbzGCzZ1JmbwGOIMzTse_8v9n3X4lHY&s=10",
+                    price: "16,800"
+                },
+                product2: {
+                    name: "Charles & Keith Slim Leather Watch",
+                    description: "Slim case wristwatch with neat leather strap.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRML7wVRNfp65HPkcwUj8i_5UQpw34v1WSxxAgQwU790BND3UXIQNhiJjTE&s=10",
+                    price: "14,900"
+                },
+                product3: {
+                    name: "Charles & Keith Square Dial Watch",
+                    description: "Modern square-case watch for chic daily wear.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7MNPGazFx25xGjAumDiqd1oH4KDFoPph021yNo06oWzzMIQYyIfEVoVY&s=10",
+                    price: "17,400"
+                },
+                product4: {
+                    name: "Charles & Keith Mesh Strap Watch",
+                    description: "Lightweight mesh-band watch easy to adjust.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmysyx3OCqrxzDj919cB7u0vgsBH3AuNVGNbletv0c9A&s=10",
+                    price: "15,900"
+                }
             },
-            product4: {
-                name: "Casio Classic Resin Strap Watch F-91W",
-                description: "Lightweight everyday digital timepiece with LED light and daily alarm.",
-                src: "https://watchcentre.pk/wp-content/uploads/2022/11/casio-f-91w-3d-mens-digital-black-resin-watch-510x510.jpg",
-                price: "5,400"
+            "Ray-Ban": {
+                product1: {
+                    name: "Ray-Ban Active Sport Timepiece",
+                    description: "Sporty everyday watch designed for active routines.",
+                    src: "https://www.lifestyle-collection.com.pk/wp-content/uploads/2022/05/RB2140-902-58-50-1.jpg",
+                    price: "19,500"
+                },
+                product2: {
+                    name: "Ray-Ban Classic Frame Watch",
+                    description: "Timeless everyday watch inspired by classic frames.",
+                    src: "https://dreamspakistan.com/cdn/shop/files/73080_1.webp?v=1749826410&width=720",
+                    price: "21,000"
+                },
+                product3: {
+                    name: "Ray-Ban Metal Accent Watch",
+                    description: "Sleek watch with subtle metallic trim.",
+                    src: "https://images2.ray-ban.com//prod-onecp-record-files/pieyewear/1bdc7442-22db-4678-b96f-b37200b089f2/0RB3016__601S4E__P21__shad__qt.png?impolicy=RB_Product_clone&width=400&bgc=%23f2f2f2",
+                    price: "22,400"
+                },
+                product4: {
+                    name: "Ray-Ban Everyday Casual Watch",
+                    description: "Comfortable wristwatch for daily outings.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2ewZKqCHJn-8ag3F8KvI_pBg8KmMF2s3zWAzQMD7SfmsWROyPJYQ29G3o&s=10",
+                    price: "20,200"
+                }
             }
         },
-        "Ray-Ban": {
-            product1: {
-                name: "Ray-Ban Classic Wayfarer Sunglasses",
-                description: "Iconic frame sunglasses with UV-protective lenses for outdoor sun protection.",
-                src: "https://www.lifestyle-collection.com.pk/wp-content/uploads/2022/05/RB2140-902-58-50-1.jpg",
-                price: "29,500"
+        eyewear: {
+            "Ray-Ban": {
+                product1: {
+                    name: "Ray-Ban Classic Wayfarer Sunglasses",
+                    description: "Iconic frame sunglasses with UV-protective lenses for outdoor sun protection.",
+                    src: "https://www.lifestyle-collection.com.pk/wp-content/uploads/2022/05/RB2140-902-58-50-1.jpg",
+                    price: "29,500"
+                },
+                product2: {
+                    name: "Ray-Ban Aviator Classic Metal Sunglasses",
+                    description: "Timeless gold-tone metal aviator sunglasses with green G-15 lenses.",
+                    src: "https://dreamspakistan.com/cdn/shop/files/73080_1.webp?v=1749826410&width=720",
+                    price: "31,000"
+                },
+                product3: {
+                    name: "Ray-Ban Clubmaster Browline Sunglasses",
+                    description: "Retro-inspired acetate and metal frame sunglasses with crystal lenses.",
+                    src: "https://images2.ray-ban.com//prod-onecp-record-files/pieyewear/1bdc7442-22db-4678-b96f-b37200b089f2/0RB3016__601S4E__P21__shad__qt.png?impolicy=RB_Product_clone&width=400&bgc=%23f2f2f2",
+                    price: "32,500"
+                },
+                product4: {
+                    name: "Ray-Ban Round Metal Sunglasses",
+                    description: "Lightweight curved-brow round sunglasses with adjustable nose pads.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2ewZKqCHJn-8ag3F8KvI_pBg8KmMF2s3zWAzQMD7SfmsWROyPJYQ29G3o&s=10",
+                    price: "30,200"
+                }
             },
-            product2: {
-                name: "Ray-Ban Aviator Classic Metal Sunglasses",
-                description: "Timeless gold-tone metal aviator sunglasses with green G-15 lenses.",
-                src: "https://dreamspakistan.com/cdn/shop/files/73080_1.webp?v=1749826410&width=720",
-                price: "31,000"
+            "Charles & Keith": {
+                product1: {
+                    name: "Charles & Keith Cat-Eye Sunglasses",
+                    description: "Chic cat-eye sunglasses with tinted lenses for sunny days.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQNeGSKgatWslB5oYJBpV-pOxVoYbzGCzZ1JmbwGOIMzTse_8v9n3X4lHY&s=10",
+                    price: "11,200"
+                },
+                product2: {
+                    name: "Charles & Keith Oval Frame Shades",
+                    description: "Retro oval sunglasses for everyday styling.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRML7wVRNfp65HPkcwUj8i_5UQpw34v1WSxxAgQwU790BND3UXIQNhiJjTE&s=10",
+                    price: "10,800"
+                },
+                product3: {
+                    name: "Charles & Keith Square Acetate Shades",
+                    description: "Bold square sunglasses with comfortable bridge fit.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7MNPGazFx25xGjAumDiqd1oH4KDFoPph021yNo06oWzzMIQYyIfEVoVY&s=10",
+                    price: "11,600"
+                },
+                product4: {
+                    name: "Charles & Keith Rimless Tinted Glasses",
+                    description: "Lightweight tinted eyewear for casual outfits.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmysyx3OCqrxzDj919cB7u0vgsBH3AuNVGNbletv0c9A&s=10",
+                    price: "12,100"
+                }
             },
-            product3: {
-                name: "Ray-Ban Clubmaster Browline Sunglasses",
-                description: "Retro-inspired acetate and metal frame sunglasses with crystal lenses.",
-                src: "https://images2.ray-ban.com//prod-onecp-record-files/pieyewear/1bdc7442-22db-4678-b96f-b37200b089f2/0RB3016__601S4E__P21__shad__qt.png?impolicy=RB_Product_clone&width=400&bgc=%23f2f2f2",
-                price: "32,500"
+            Jafferjees: {
+                product1: {
+                    name: "Jafferjees Leather Sunglass Case",
+                    description: "Protective leather case to keep eyewear safe while traveling.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR9sOuEXCabdc6cF0CtbernVrzqh-5CpGVuO7Kz5gICw&s=10",
+                    price: "4,800"
+                },
+                product2: {
+                    name: "Jafferjees Classic Sun Shades",
+                    description: "Everyday dark-lens sunglasses with classic frame.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRkbGkKYnZKrZNU90KN47wnjl9_OV9g9xCMAg5KdUfaOy4GwrqK4x17F9P&s=10",
+                    price: "9,500"
+                },
+                product3: {
+                    name: "Jafferjees Tortoiseshell Frame Shades",
+                    description: "Warm-toned frame sunglasses for daytime outings.",
+                    src: "https://cdn.shopify.com/s/files/1/0639/2909/0243/files/5677-01-1.jpg?v=1762777254",
+                    price: "10,200"
+                },
+                product4: {
+                    name: "Jafferjees Eyewear Pouch & Cloth Set",
+                    description: "Soft pouch with lens cloth for daily eyewear care.",
+                    src: "https://jafferjees.com/cdn/shop/files/1_10_1_2.jpg?v=1746990273",
+                    price: "3,400"
+                }
             },
-            product4: {
-                name: "Ray-Ban Round Metal Sunglasses",
-                description: "Lightweight curved-brow round sunglasses with adjustable nose pads.",
-                src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2ewZKqCHJn-8ag3F8KvI_pBg8KmMF2s3zWAzQMD7SfmsWROyPJYQ29G3o&s=10",
-                price: "30,200"
+            Casio: {
+                product1: {
+                    name: "Casio Outdoor Sun Shield Shades",
+                    description: "Practical outdoor sunglasses for driving and travel.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE5XCE4-Sj3VAb9esqF8qZ9TwBUjM2fjdvTYXDFUW6DW14oDAH4KYsYTly&s=10",
+                    price: "7,600"
+                },
+                product2: {
+                    name: "Casio Sport Wrap Sunglasses",
+                    description: "Snug-fit shades for outdoor activities.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVEW2oQYM-0rxscP_LYpMTlhW8RaVdiewWvfmig6HhpA&s=10",
+                    price: "8,900"
+                },
+                product3: {
+                    name: "Casio Retro Everyday Shades",
+                    description: "Simple casual sunglasses for daily sun protection.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm4UwRxJ6NbX_AwdEt7gxqq3wFLBKL7e2-Fu-m5eOV-lx3VA1a5P4KFnY&s=10",
+                    price: "7,200"
+                },
+                product4: {
+                    name: "Casio Travel Eyewear Kit",
+                    description: "Compact sun shades with protective hard case.",
+                    src: "https://watchcentre.pk/wp-content/uploads/2022/11/casio-f-91w-3d-mens-digital-black-resin-watch-510x510.jpg",
+                    price: "8,400"
+                }
             }
         },
-        "Charles & Keith": {
-            product1: {
-                name: "Charles & Keith Structured Crossbody Bag",
-                description: "A compact crossbody bag with an adjustable strap for daily essentials.",
-                src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQNeGSKgatWslB5oYJBpV-pOxVoYbzGCzZ1JmbwGOIMzTse_8v9n3X4lHY&s=10",
-                price: "15,400"
+        bags: {
+            "Charles & Keith": {
+                product1: {
+                    name: "Charles & Keith Structured Crossbody Bag",
+                    description: "A compact crossbody bag with an adjustable strap for daily essentials.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQNeGSKgatWslB5oYJBpV-pOxVoYbzGCzZ1JmbwGOIMzTse_8v9n3X4lHY&s=10",
+                    price: "15,400"
+                },
+                product2: {
+                    name: "Charles & Keith Quilted Chain Shoulder Bag",
+                    description: "Elegant quilted shoulder bag featuring a metallic chain strap and magnetic closure.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRML7wVRNfp65HPkcwUj8i_5UQpw34v1WSxxAgQwU790BND3UXIQNhiJjTE&s=10",
+                    price: "18,900"
+                },
+                product3: {
+                    name: "Charles & Keith Everyday Tote Bag",
+                    description: "Spacious structured tote bag ideal for work, university, and travel.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmysyx3OCqrxzDj919cB7u0vgsBH3AuNVGNbletv0c9A&s=10",
+                    price: "21,500"
+                },
+                product4: {
+                    name: "Charles & Keith Mini Top-Handle Bag",
+                    description: "Compact structured bag for evening outings.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7MNPGazFx25xGjAumDiqd1oH4KDFoPph021yNo06oWzzMIQYyIfEVoVY&s=10",
+                    price: "14,200"
+                }
             },
-            product2: {
-                name: "Charles & Keith Quilted Chain Shoulder Bag",
-                description: "Elegant quilted shoulder bag featuring a metallic chain strap and magnetic closure.",
-                src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRML7wVRNfp65HPkcwUj8i_5UQpw34v1WSxxAgQwU790BND3UXIQNhiJjTE&s=10",
-                price: "18,900"
+            Jafferjees: {
+                product1: {
+                    name: "Jafferjees Leather Messenger Bag",
+                    description: "Handcrafted leather bag for laptops, notebooks, and work essentials.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRkbGkKYnZKrZNU90KN47wnjl9_OV9g9xCMAg5KdUfaOy4GwrqK4x17F9P&s=10",
+                    price: "28,500"
+                },
+                product2: {
+                    name: "Jafferjees Leather Tote Bag",
+                    description: "Durable leather tote with clean stitching for daily carry.",
+                    src: "https://jafferjees.com/cdn/shop/files/1_10_1_2.jpg?v=1746990273",
+                    price: "24,900"
+                },
+                product3: {
+                    name: "Jafferjees Travel Duffel Bag",
+                    description: "Spacious leather travel bag for weekend trips.",
+                    src: "https://cdn.shopify.com/s/files/1/0639/2909/0243/files/5677-01-1.jpg?v=1762777254",
+                    price: "36,000"
+                },
+                product4: {
+                    name: "Jafferjees Compact Sling Bag",
+                    description: "Hands-free sling bag for quick errands and travel.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR9sOuEXCabdc6cF0CtbernVrzqh-5CpGVuO7Kz5gICw&s=10",
+                    price: "16,500"
+                }
             },
-            product3: {
-                name: "Charles & Keith Classic Zip Cardholder",
-                description: "Slim multi-slot cardholder with a zippered coin compartment.",
-                src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7MNPGazFx25xGjAumDiqd1oH4KDFoPph021yNo06oWzzMIQYyIfEVoVY&s=10",
-                price: "7,200"
+            Casio: {
+                product1: {
+                    name: "Casio Everyday Utility Backpack",
+                    description: "Lightweight daypack for college, gym, and daily commute.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE5XCE4-Sj3VAb9esqF8qZ9TwBUjM2fjdvTYXDFUW6DW14oDAH4KYsYTly&s=10",
+                    price: "7,800"
+                },
+                product2: {
+                    name: "Casio Compact Crossbody Pouch",
+                    description: "Small pouch bag for phone, keys, and essentials.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm4UwRxJ6NbX_AwdEt7gxqq3wFLBKL7e2-Fu-m5eOV-lx3VA1a5P4KFnY&s=10",
+                    price: "5,200"
+                },
+                product3: {
+                    name: "Casio Outdoor Gear Bag",
+                    description: "Sturdy bag designed for outdoor and weekend outings.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVEW2oQYM-0rxscP_LYpMTlhW8RaVdiewWvfmig6HhpA&s=10",
+                    price: "9,400"
+                },
+                product4: {
+                    name: "Casio Slim Laptop Sleeve Bag",
+                    description: "Padded everyday carry bag for slim laptops and accessories.",
+                    src: "https://watchcentre.pk/wp-content/uploads/2022/11/casio-f-91w-3d-mens-digital-black-resin-watch-510x510.jpg",
+                    price: "6,600"
+                }
             },
-            product4: {
-                name: "Charles & Keith Everyday Tote Bag",
-                description: "Spacious structured tote bag ideal for work, university, and travel.",
-                src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmysyx3OCqrxzDj919cB7u0vgsBH3AuNVGNbletv0c9A&s=10",
-                price: "21,500"
+            "Ray-Ban": {
+                product1: {
+                    name: "Ray-Ban Heritage Canvas Tote",
+                    description: "Casual tote bag styled with classic heritage branding.",
+                    src: "https://www.lifestyle-collection.com.pk/wp-content/uploads/2022/05/RB2140-902-58-50-1.jpg",
+                    price: "12,500"
+                },
+                product2: {
+                    name: "Ray-Ban Travel Organizer Bag",
+                    description: "Compact travel bag for sunglasses, charger, and daily items.",
+                    src: "https://dreamspakistan.com/cdn/shop/files/73080_1.webp?v=1749826410&width=720",
+                    price: "10,400"
+                },
+                product3: {
+                    name: "Ray-Ban Weekend Duffel",
+                    description: "Lightweight carry bag for short trips.",
+                    src: "https://images2.ray-ban.com//prod-onecp-record-files/pieyewear/1bdc7442-22db-4678-b96f-b37200b089f2/0RB3016__601S4E__P21__shad__qt.png?impolicy=RB_Product_clone&width=400&bgc=%23f2f2f2",
+                    price: "15,800"
+                },
+                product4: {
+                    name: "Ray-Ban Everyday Crossbody",
+                    description: "Simple crossbody bag for casual outings.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2ewZKqCHJn-8ag3F8KvI_pBg8KmMF2s3zWAzQMD7SfmsWROyPJYQ29G3o&s=10",
+                    price: "11,900"
+                }
             }
         },
-        Jafferjees: {
-            product1: {
-                name: "Jafferjees Leather Bi-Fold Wallet",
-                description: "A handcrafted full-grain leather wallet with card slots and cash compartment.",
-                src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRkbGkKYnZKrZNU90KN47wnjl9_OV9g9xCMAg5KdUfaOy4GwrqK4x17F9P&s=10",
-                price: "6,800"
+        walletsAndBelts: {
+            Jafferjees: {
+                product1: {
+                    name: "Jafferjees Leather Bi-Fold Wallet",
+                    description: "A handcrafted full-grain leather wallet with card slots and cash compartment.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRkbGkKYnZKrZNU90KN47wnjl9_OV9g9xCMAg5KdUfaOy4GwrqK4x17F9P&s=10",
+                    price: "6,800"
+                },
+                product2: {
+                    name: "Jafferjees Reversible Formal Leather Belt",
+                    description: "Classic reversible black-and-brown leather belt with brushed metal buckle.",
+                    src: "https://cdn.shopify.com/s/files/1/0639/2909/0243/files/5677-01-1.jpg?v=1762777254",
+                    price: "7,500"
+                },
+                product3: {
+                    name: "Jafferjees Leather Passport Cover",
+                    description: "Protective travel organizer with slots for passport, boarding pass, and cards.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR9sOuEXCabdc6cF0CtbernVrzqh-5CpGVuO7Kz5gICw&s=10",
+                    price: "5,200"
+                },
+                product4: {
+                    name: "Jafferjees Leather Keychain & Card Case Set",
+                    description: "Gift-boxed genuine leather card sleeve paired with a matching metal-ring keychain.",
+                    src: "https://jafferjees.com/cdn/shop/files/1_10_1_2.jpg?v=1746990273",
+                    price: "5,900"
+                }
             },
-            product2: {
-                name: "Jafferjees Reversible Formal Leather Belt",
-                description: "Classic reversible black-and-brown leather belt with brushed metal buckle.",
-                src: "https://cdn.shopify.com/s/files/1/0639/2909/0243/files/5677-01-1.jpg?v=1762777254",
-                price: "7,500"
+            "Charles & Keith": {
+                product1: {
+                    name: "Charles & Keith Classic Zip Cardholder",
+                    description: "Slim multi-slot cardholder with a zippered coin compartment.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7MNPGazFx25xGjAumDiqd1oH4KDFoPph021yNo06oWzzMIQYyIfEVoVY&s=10",
+                    price: "7,200"
+                },
+                product2: {
+                    name: "Charles & Keith Tri-Fold Wallet",
+                    description: "Compact wallet with card slots and snap closure.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQNeGSKgatWslB5oYJBpV-pOxVoYbzGCzZ1JmbwGOIMzTse_8v9n3X4lHY&s=10",
+                    price: "8,900"
+                },
+                product3: {
+                    name: "Charles & Keith Slim Waist Belt",
+                    description: "Neat everyday belt with subtle buckle detail.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRML7wVRNfp65HPkcwUj8i_5UQpw34v1WSxxAgQwU790BND3UXIQNhiJjTE&s=10",
+                    price: "6,400"
+                },
+                product4: {
+                    name: "Charles & Keith Zip Around Wallet",
+                    description: "Organizes cards, cash, and coins in one zip wallet.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmysyx3OCqrxzDj919cB7u0vgsBH3AuNVGNbletv0c9A&s=10",
+                    price: "9,500"
+                }
             },
-            product3: {
-                name: "Jafferjees Leather Passport Cover",
-                description: "Protective travel organizer with slots for passport, boarding pass, and cards.",
-                src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR9sOuEXCabdc6cF0CtbernVrzqh-5CpGVuO7Kz5gICw&s=10*-**-",
-                price: "5,200"
+            Casio: {
+                product1: {
+                    name: "Casio Everyday Card Wallet",
+                    description: "Slim wallet for cards and daily cash.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE5XCE4-Sj3VAb9esqF8qZ9TwBUjM2fjdvTYXDFUW6DW14oDAH4KYsYTly&s=10",
+                    price: "4,200"
+                },
+                product2: {
+                    name: "Casio Nylon Web Belt",
+                    description: "Adjustable casual belt for outdoor and daily wear.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVEW2oQYM-0rxscP_LYpMTlhW8RaVdiewWvfmig6HhpA&s=10",
+                    price: "3,600"
+                },
+                product3: {
+                    name: "Casio Bi-Fold Pocket Wallet",
+                    description: "Lightweight folding wallet for everyday carry.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm4UwRxJ6NbX_AwdEt7gxqq3wFLBKL7e2-Fu-m5eOV-lx3VA1a5P4KFnY&s=10",
+                    price: "4,600"
+                },
+                product4: {
+                    name: "Casio Travel ID Holder",
+                    description: "Compact holder for ID cards and transit passes.",
+                    src: "https://watchcentre.pk/wp-content/uploads/2022/11/casio-f-91w-3d-mens-digital-black-resin-watch-510x510.jpg",
+                    price: "3,900"
+                }
             },
-            product4: {
-                name: "Jafferjees Leather Keychain & Card Case Set",
-                description: "Gift-boxed genuine leather card sleeve paired with a matching metal-ring keychain.",
-                src: "https://jafferjees.com/cdn/shop/files/1_10_1_2.jpg?v=1746990273",
-                price: "5,900"
+            "Ray-Ban": {
+                product1: {
+                    name: "Ray-Ban Leather Pocket Wallet",
+                    description: "Clean bi-fold wallet styled with classic heritage detail.",
+                    src: "https://www.lifestyle-collection.com.pk/wp-content/uploads/2022/05/RB2140-902-58-50-1.jpg",
+                    price: "8,500"
+                },
+                product2: {
+                    name: "Ray-Ban Classic Leather Belt",
+                    description: "Everyday belt with metal buckle for casual trousers.",
+                    src: "https://dreamspakistan.com/cdn/shop/files/73080_1.webp?v=1749826410&width=720",
+                    price: "9,200"
+                },
+                product3: {
+                    name: "Ray-Ban Slim Card Case",
+                    description: "Minimal card holder for essential cards.",
+                    src: "https://images2.ray-ban.com//prod-onecp-record-files/pieyewear/1bdc7442-22db-4678-b96f-b37200b089f2/0RB3016__601S4E__P21__shad__qt.png?impolicy=RB_Product_clone&width=400&bgc=%23f2f2f2",
+                    price: "6,700"
+                },
+                product4: {
+                    name: "Ray-Ban Travel Document Wallet",
+                    description: "Handy zip wallet for cards and travel notes.",
+                    src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2ewZKqCHJn-8ag3F8KvI_pBg8KmMF2s3zWAzQMD7SfmsWROyPJYQ29G3o&s=10",
+                    price: "8,900"
+                }
             }
         }
     }
 };
 
-var productsContainer = document.getElementById("productContainer");
-var outputHtml = "";
-var totalCount = 0;
+var productContainer = document.getElementById("productContainer");
+for (var sectionKey in catalogData) {
+    var categories = catalogData[sectionKey];
 
-for (var mainCat in allProduct) {
-    var mainObj = allProduct[mainCat];
+    for (var categoryKey in categories) {
+        var brands = categories[categoryKey];
 
-    for (var secondKey in mainObj) {
-        var secondObj = mainObj[secondKey];
+        for (var brandKey in brands) {
+            var products = brands[brandKey];
 
-        for (var thirdKey in secondObj) {
-            var thirdObj = secondObj[thirdKey];
+            for (var productKey in products) {
+                var item = products[productKey];
 
-            if (thirdObj && thirdObj.name) {
-                totalCount++;
-                console.log(totalCount + ". [" + mainCat + " > " + secondKey + "] " + thirdObj.name + " - PKR " + thirdObj.price);
-                outputHtml += makeProductCard(thirdObj, mainCat, secondKey);
+                productContainer.innerHTML += `
+                        <div class="col-md-4 col-sm-6 mb-4">
+                            <div class="card h-100 shadow-sm m-2 mt-2">
+                                <img src="${item.src}" alt="${item.name}" class="card-img-top" style="height: 400px; object-fit: cover;">
+                                <div class="card-body d-flex flex-column">
+                                    <small class="text-muted mb-2 badge bg-secondary mb-2 align-self-start">${categoryKey.toUpperCase()} | ${brandKey}</small>
+                                    <h5 class="card-title">${item.name}</h5>
+                                    <p class="card-text small flex-grow-1">${item.description}</p>
+                                    <strong>PKR ${item.price}</strong>
+                                    <button class="btn btn-outline-primary btn-sm">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    `
             }
-            else if (typeof thirdObj === "object" && thirdObj !== null) {
-                for (var prodKey in thirdObj) {
-                    var item = thirdObj[prodKey];
-                    if (item && item.name) {
-                        totalCount++;
-                        console.log(totalCount + ". [" + secondKey + " > " + thirdKey + "] " + item.name + " - PKR " + item.price);
-                        outputHtml += makeProductCard(item, secondKey, thirdKey);
-                    }
+        }
+    }
+}
+var categoryMenu = document.getElementById("categoryMenu");
+var brandMenu = document.getElementById("brandMenu");
+var productContainer = document.getElementById("productContainer");
+
+categoryMenu.innerHTML = `<option value="">Select Category</option>`;
+
+for (var mainSection in catalogData) {
+    
+        categoryMenu.innerHTML += `<option value="${mainSection}">${mainSection.toUpperCase()}</option>`;
+    
+}
+
+function categoryChange() {
+    productContainer.innerHTML = ""
+    brandMenu.innerHTML = `<option value="">Select Brand</option>`;
+
+    for (var mainSection in catalogData) {
+        if(mainSection===categoryMenu.value)
+        for (var categories in catalogData[mainSection]) {
+            var isSelectedCategory = Number(categories === categoryMenu.value && categoryMenu.value !== "");
+
+            for (var brands in catalogData[mainSection][categories]) {
+            //  var brandOptionHtml = `<option value="${brands}">${brands.toUpperCase()}</option>`;
+                // var brandOptionChunks = ["", brandOptionHtml];
+                brandMenu.innerHTML+=`<option value="${brands}">${brands.toUpperCase()}</option>`
+                brandMenu.innerHTML +=catalogData[isSelectedCategory];
+
+                for (var items in catalogData[mainSection][categories][brands]) {
+                    var itemDetails = catalogData[mainSection][categories][brands][items];
+                    var cardHtml = `
+                    <div class="col">
+                        <div class="card h-100 mt-2">
+                            <img src="${itemDetails.src}" class="card-img-top" alt="${itemDetails.name}">
+                            <div class="card-body">
+                                <h5 class="card-title">${itemDetails.name}</h5>
+                                <p class="card-text">${itemDetails.description}</p>
+                                <nav aria-label="breadcrumb">
+                                    <ol class="breadcrumb">
+                                        <li class="breadcrumb-item active" aria-current="page">${brands}</li>
+                                    </ol>
+                                </nav>
+                                <div class="card-footer">
+                                    <small class="text-body-secondary d-flex justify-content-between">
+                                        <span class="mt-2">Price: Rs. ${itemDetails.price}/- </span>
+                                        <button class="btn btn-success">Add To Cart</button>
+                                    </small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>`;
+                    var cardChunks = ["", cardHtml];
+                    productContainer.innerHTML += cardChunks[isSelectedCategory];
                 }
             }
         }
     }
 }
 
-function makeProductCard(item, category, brand) {
-    var imgSrc = item.src || "https://placehold.co/600x400?text=" + encodeURIComponent(item.name);
+function brandChange() {
+    productContainer.innerHTML = "";
 
-    return (
-        '<div class="col-md-4 col-sm-6 mb-4">' +
-            '<div class="card h-100 shadow-sm border-0 m-1">' +
-                '<img src="' + imgSrc + '" alt="' + item.name + '" class="card-img-top" style="height: 220px; object-fit: cover;">' +
-                '<div class="card-body d-flex flex-column">' +
-                    '<span class="badge bg-secondary mb-2 align-self-start">' + category.toUpperCase() + ' | ' + brand + '</span>' +
-                    '<h5 class="card-title h6 fw-bold">' + item.name + '</h5>' +
-                    '<p class="card-text text-muted small flex-grow-1">' + item.description + '</p>' +
-                    '<div class="d-flex justify-content-between align-items-center mt-2">' +
-                        '<span class="text-primary fw-bold">PKR ' + item.price + '</span>' +
-                        '<button class="btn btn-outline-primary btn-sm">Add to Cart</button>' +
-                    '</div>' +
-                '</div>' +
-            '</div>' +
-        '</div>'
-    );
-}
+    for (var mainSection in catalogData) {
+        for (var categories in catalogData[mainSection]) {
+            for (var brands in catalogData[mainSection][categories]) {
+                var hasBrandSelected = Number(brandMenu.value !== "");
+                var activeBrandTarget = [categories, brandMenu.value][hasBrandSelected];
+                var isMatch = Number(
+                    mainSection === categoryMenu.value &&
+                    categoryMenu.value !== "" &&
+                    brands === brandMenu.value
+                );
 
-if (productsContainer) {
-    productsContainer.innerHTML = outputHtml;
+                for (var items in catalogData[mainSection][categories][brands]) {
+                    var itemDetails = catalogData.beautyProduct ? catalogData[mainSection][categories][brands][items] : catalogData[mainSection][categories][brands][items];
+                    var cardHtml = `
+                    <div class="col">
+                        <div class="card h-100 mt-2">
+                            <img src="${itemDetails.src}" class="card-img-top" alt="${itemDetails.name}">
+                            <div class="card-body">
+                                <h5 class="card-title">${itemDetails.name}</h5>
+                                <p class="card-text">${itemDetails.description}</p>
+                                <nav aria-label="breadcrumb">
+                                    <ol class="breadcrumb">
+                                        <li class="breadcrumb-item active" aria-current="page">${brands}</li>
+                                    </ol>
+                                </nav>
+                                <div class="card-footer">
+                                    <small class="text-body-secondary d-flex justify-content-between">
+                                        <span class="mt-2">Price: Rs. ${itemDetails.price}/- </span>
+                                        <button class="btn btn-success">Add To Cart</button>
+                                    </small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>`;
+                    var cardChunks = ["", cardHtml];
+                    productContainer.innerHTML += cardChunks[isMatch];
+                }
+            }
+        }
+    }
 }
-console.log("Loop complete. Total products loaded: " + totalCount);
